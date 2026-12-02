@@ -1142,15 +1142,6 @@ window.LECCIONES = {
     "gloria a Dios por todo.",
     "Amén."
   ],
-  "oracionPublica": [
-    "Señor, tú ves más allá de lo que yo veo.",
-    "Te pido lo que necesito,",
-    "y te entrego lo que no entiendo.",
-    "Con mucho o con poco, en la salud o en la enfermedad,",
-    "que no se haga mi voluntad, sino la tuya.",
-    "Gloria a Dios por todo.",
-    "Amén."
-  ],
   "puente": "Navidad: ¿qué nos dice que la bendición más grande haya llegado en la pobreza de Belén?",
   "audios": [],
   "videos": [],
