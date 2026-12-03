@@ -884,174 +884,199 @@ window.LECCIONES = {
 
   "las-bendiciones-que-no-vemos": {
   "tema": "Las bendiciones que no vemos",
-  "fuente": "Biblia · Job 1,21 y Filipenses 4,10-13",
+  "fuente": "Biblia · Job 1,21; 42,5 y Filipenses 4,10-13",
   "categoria": "Oración",
-  "lectura": "12 min de lectura",
-  "idea": "Las bendiciones de Dios son un regalo de quien ve más allá de lo que nosotros alcanzamos a ver. Como un niño que solo ve la inmediatez de su mundo, nosotros apenas vemos el momento. Por eso la bendición no es solo la abundancia: Dios está presente en la vida y en la muerte, en la abundancia y en la escasez, en la compañía y en la soledad, en la salud y en la enfermedad; en lo sencillo tanto como en lo grandioso.",
+  "lectura": "18 min de lectura",
+  "idea": "Las bendiciones de Dios son el regalo de quien mira nuestra historia entera cuando nosotros apenas alcanzamos a ver una página. Por eso la bendición más honda no es solo la abundancia ni que todo salga como esperábamos, sino que Dios no aparte su rostro de nosotros: está presente en la vida y en la muerte, en la abundancia y en la escasez, en la compañía y en la soledad, en la salud y en la enfermedad; en lo sencillo de cada día tanto como en lo grandioso.",
   "preguntaCentral": "¿Puedo decirle a Dios «gracias» también por lo que todavía no entiendo?",
-  "objetivo": "Ampliar nuestra idea de bendición más allá de la abundancia, reconocer la presencia de Dios en toda circunstancia y aprender a hacer la oración difícil: pedir con confianza y, al mismo tiempo, aceptar por completo su voluntad.",
-  "lecturaBase": "Filipenses 4,10-13",
+  "objetivo": "Despertar la mirada más allá de lo inmediato y de la mera abundancia, reconocer la gracia que nos sostiene tanto en la prueba como en lo cotidiano, y aprender a hacer la oración difícil: pedir con total confianza de hijos dejando en manos del Padre la última palabra.",
+  "lecturaBase": "Filipenses 4,10-13 y Job 1,20-22; 42,5",
   "puntos": [
     {
       "id": "P1",
-      "t": "Lo que alcanza a ver un niño",
-      "refs": "Is 55,8-9 · 2 Pe 3,8",
+      "t": "Lo que todavía no alcanzamos a ver",
+      "refs": "Is 55,8-9 · 2 Pe 3,8-9 · Gn 50,20",
       "p": [
-        "Un niño solo ve la inmediatez de su mundo. La vacuna le duele, el «no» a otro dulce le parece injusto y la espera le parece eterna. Sus papás ven lo que él todavía no puede ver.",
-        "A nosotros nos pasa algo parecido con Dios: apenas alcanzamos a ver el momento. Isaías lo dice así: los pensamientos de Dios no son nuestros pensamientos, ni sus caminos son nuestros caminos.",
-        "La segunda lectura de este domingo de Adviento añade que para el Señor un día es como mil años, y mil años como un día. Él ve la historia completa; nosotros, una página."
+        "Un niño habita solo la inmediatez de su mundo: la vacuna le duele hoy, el «no» a algo que le haría daño le parece injusto y cualquier espera se le vuelve interminable, porque todavía no alcanza a ver el cuidado de sus padres. Pero al crecer no dejamos del todo ese límite: ante el tiempo seguimos mirando nuestra vida como el reverso de un bordado, lleno de nudos e hilos cortados, sin ver aún el dibujo que se forma del otro lado.",
+        "Isaías recuerda que los pensamientos y caminos de Dios son más altos que los nuestros, y la segunda lectura de este domingo de Adviento explica por qué: para el Señor un día es como mil años y mil años como un día. Si a veces parece tardar, añade san Pedro, no es por frialdad ni olvido, sino porque tiene paciencia con nosotros y no quiere que nadie se pierda.",
+        "José tardó más de veinte años —entre el pozo al que lo arrojaron sus hermanos, la esclavitud y una cárcel injusta en Egipto— en comprender por qué estaba ahí. Solo al final, mirando atrás, pudo decirles sin rencor: «Ustedes pensaron hacerme mal, pero Dios lo pensó para bien, para dar vida a un pueblo numeroso». Dios lee la obra entera mientras nosotros deletreamos una página."
       ],
-      "a": "Recuerda algo que de niño te pareció injusto y que hoy entiendes como cuidado.",
-      "pregunta": "¿Qué situación de mi vida estoy mirando hoy solo desde la inmediatez del momento?",
-      "transicion": "Si vemos tan poco, quizá también llamamos bendición a muy poco.",
+      "a": "Recuerda un momento de tu pasado que en su día te pareció un callejón sin salida y que con los años comprendiste de otra manera.",
+      "pregunta": "¿Qué situación de mi vida estoy juzgando hoy únicamente por la página de este momento?",
+      "transicion": "Si apenas alcanzamos a ver una página, no es raro que también llamemos bendición a muy poco.",
       "ecos": [
         {
           "tipo": "Liturgia",
-          "t": "II domingo de Adviento",
-          "d": "Las lecturas del domingo 6 de diciembre son Isaías 40,1-5.9-11; el Salmo 85; 2 Pedro 3,8-14 y Marcos 1,1-8. La carta de Pedro responde a quienes sentían que Dios tardaba: no tarda, tiene paciencia."
+          "t": "II domingo de Adviento · La paciencia de Dios",
+          "d": "Las lecturas del domingo 6 de diciembre (Ciclo B) son Isaías 40,1-5.9-11; Salmo 85; 2 Pedro 3,8-14 y Marcos 1,1-8. Pedro responde a quienes sentían que la promesa de Dios se demoraba: lo que parece tardanza es paciencia misericordiosa (2 Pe 3,9)."
+        },
+        {
+          "tipo": "Biblia",
+          "t": "José en Egipto: veinte años sin ver el desenlace",
+          "d": "Vendido a los diecisiete años (Gn 37,2) y olvidado en prisión (Gn 40,23), José no recibió explicaciones mientras sufría. Recién en el reencuentro con su familia descubrió que Dios lo había enviado por delante para preservarles la vida (Gn 45,5-8; 50,20)."
         }
       ]
     },
     {
       "id": "P2",
       "t": "La bendición no es solo abundancia",
-      "refs": "Job 1,20-22",
+      "refs": "Job 1,20-22 · Job 42,1-6 · Nm 6,24-26",
       "p": [
-        "Casi siempre oramos pidiendo cosas: salud, bienestar económico, trabajo, inspiración. Es bueno pedir. Pero sin darnos cuenta llamamos bendición solo a lo que nos gusta, y lo demás lo vivimos como ausencia de Dios.",
-        "Job lo pierde todo en un día. Su respuesta sorprende: «El Señor ha dado; el Señor ha quitado. ¡Bendito sea el nombre del Señor!» No niega el dolor; se rasga la ropa y llora. Pero no deja de bendecir.",
-        "La bendición más profunda no es lo que Dios nos da, sino Dios mismo, que no se va cuando las cosas se van."
+        "Casi siempre oramos pidiendo cosas buenas y necesarias: salud, sustento, trabajo, paz para los nuestros. Pedirlo está bien. La trampa aparece cuando, sin darnos cuenta, reducimos la palabra «bendición» a que nos vaya bien y leemos cualquier pérdida o contratiempo como señal de que Dios se alejó.",
+        "El libro de Job rompe esa contabilidad religiosa. Al perderlo todo en un día, Job se rasga el manto, llora en tierra y pronuncia una frase sobrecogedora: «El Señor dio, el Señor quitó; ¡bendito sea el nombre del Señor!». Pero la Escritura no lo pinta de piedra: en los capítulos siguientes Job grita su angustia, pregunta «¿por qué?» y rechaza la explicación fácil de sus amigos, que insistían en que toda prosperidad es premio y todo dolor es castigo. Al final, Dios reprueba a los amigos y declara que Job habló con verdad, porque aun llorando nunca dejó de hablar con Él.",
+        "Lo más hondo ocurre antes de que Job recupere un solo bien material. Todavía enfermo y sentado sobre ceniza, le dice a Dios: «Yo te conocía solo de oídas; ahora te han visto mis ojos». Como en la antigua bendición sacerdotal de Números —que no promete graneros llenos, sino que el Señor vuelva su rostro hacia nosotros y nos conceda la paz—, la bendición verdadera no es el regalo, sino la presencia de Aquel que no se va cuando las cosas se van."
       ],
-      "a": "Haz una lista corta de bendiciones de este año y agrega una que no parecía bendición cuando llegó.",
-      "pregunta": "¿Qué cosas llamo bendición y cuáles nunca se me ocurriría llamar así?",
-      "transicion": "Esa presencia de Dios no está solo en lo extraordinario.",
+      "a": "Haz una lista breve de bendiciones de este año y agrega una que, cuando llegó, no tenía forma de bendición.",
+      "pregunta": "¿Sigo midiendo cuánto me quiere Dios según qué tan bien me salen las cosas?",
+      "transicion": "Ese rostro de Dios tampoco espera momentos espectaculares para hacerse presente.",
       "ecos": [
+        {
+          "tipo": "Contexto bíblico",
+          "t": "Qué significa «bendecir» en la Escritura",
+          "d": "En la bendición de Aarón (Nm 6,24-26), ser bendecido es que Dios nos guarde, haga brillar su rostro sobre nosotros y nos dé su paz. El Catecismo (CCE 1078) subraya que toda bendición es ante todo don de la vida y cercanía de Dios mismo (Ef 1,3)."
+        },
         {
           "tipo": "Padres de la Iglesia",
           "t": "San Juan Crisóstomo · «Gloria a Dios por todo»",
-          "d": "Obispo de Constantinopla, murió desterrado en el año 407, cerca de Comana. Según Paladio (Diálogo sobre la vida de san Juan Crisóstomo, cap. XI), sus últimas palabras fueron la fórmula que repetía siempre: «Gloria a Dios por todo»."
+          "d": "Obispo de Constantinopla, murió camino al destierro en el año 407, cerca de Comana. Según Paladio (Diálogo sobre la vida de san Juan Crisóstomo, cap. XI), sus últimas palabras en el agotamiento final fueron la oración que repetía en días buenos y malos: «Gloria a Dios por todo»."
         }
       ]
     },
     {
       "id": "P3",
       "t": "Dios en lo sencillo y en lo grandioso",
-      "refs": "Is 40,1-11 · Mc 1,1-8",
+      "refs": "Is 40,1-11 · Sal 85,9-14 · Mc 1,1-8",
       "p": [
-        "El evangelio de este domingo empieza la gran noticia de Jesús en el desierto, con Juan vestido de pelo de camello, comiendo langostas y miel silvestre. Lo más grande comienza en lo más sencillo.",
-        "Isaías dice que toda la gente es como hierba que se seca, pero la palabra de Dios permanece para siempre. Lo que nos parece grandioso pasa; lo que Dios hace en lo pequeño queda.",
-        "Volvemos al desierto donde empezó este camino. Ahí aprendimos que Dios se encuentra en la necesidad. Hoy damos un paso más: todo comparte la presencia de Dios, lo sencillo y lo grandioso."
+        "No solo nos cuesta reconocer las bendiciones cuando algo duele; también dejamos de verlas cuando nada extraordinario ocurre. Despertar respirando, el pan en la mesa, una voz amiga al teléfono, el perdón silencioso de quien convive con nosotros o los tropiezos de los que fuimos librados sin enterarnos se vuelven invisibles por pura costumbre.",
+        "El evangelio de este domingo abre con un título solemne —«Comienzo de la Buena Noticia de Jesús, el Mesías, Hijo de Dios»— e inmediatamente enfoca el desierto y la sencillez austera de Juan Bautista. Isaías hace el mismo movimiento: el Dios ante quien los imperios pasan como hierba seca es también un pastor que levanta en brazos a los corderos. Y el salmo dominical une cielo y suelo: la fidelidad brota de la tierra mientras la justicia de Dios mira desde lo alto.",
+        "Regresamos así al desierto con el que iniciamos nuestras sesiones, pero dando un paso más: allá descubrimos a Dios cuando se caían los apoyos; hoy reconocemos que su presencia lo abraza todo, tanto el asombro de lo grandioso como la fidelidad callada de cada día."
       ],
-      "a": "Al final del día, nombra una cosa pequeña en la que Dios estuvo presente.",
-      "pregunta": "¿Dónde me cuesta reconocer a Dios: en lo grande que me deslumbra o en lo pequeño que no miro?",
-      "transicion": "Pero decir que todo es bendición también puede doler, y conviene decirlo con cuidado.",
+      "a": "Antes de terminar el día, nombra una bendición tan cotidiana que normalmente ni siquiera agradeces.",
+      "pregunta": "¿Qué bendición silenciosa de mis días he empezado a dar por sentada?",
+      "transicion": "Ahora bien: cuando esa vida cotidiana se quiebra y llega el sufrimiento, hablar de bendición exige mucho cuidado y mucha verdad.",
       "ecos": [
         {
           "tipo": "Contexto bíblico",
-          "t": "Consuelen a mi pueblo",
-          "d": "Isaías 40 abre la parte del libro dirigida a los desterrados en Babilonia. A un pueblo que lo había perdido casi todo, Dios le habla primero de consuelo, y lo presenta como un pastor que lleva a los corderos en su regazo."
+          "t": "Consuelen a mi pueblo (Isaías 40)",
+          "d": "Isaías 40 abre el Libro de la Consolación para los desterrados en Babilonia. A un pueblo cansado que creía haber perdido su futuro, Dios no le empieza pidiendo cuentas: le habla al corazón y le promete llevarlo en su regazo."
+        },
+        {
+          "tipo": "Santos",
+          "t": "Fray Lorenzo y santa Teresita · «Todo es gracia»",
+          "d": "El hermano Lorenzo de la Resurrección (siglo XVII) escribía que poseía a Dios con igual tranquilidad entre el ruido de la cocina del convento que de rodillas ante el Santísimo. Dos siglos después, santa Teresita de Lisieux resumió esa misma mirada desde su cama de enferma: «Todo es gracia»."
         }
       ]
     },
     {
       "id": "P4",
       "t": "No es que Dios quiera el dolor",
-      "refs": "Rom 8,28 · CCE 312-313 · CCE 324",
+      "refs": "Rom 8,28 · 2 Co 12,7-10 · CCE 312-313, 324",
       "p": [
-        "Decir que la enfermedad, la escasez o la muerte también son bendición no significa que Dios disfrute nuestro dolor ni que nos castigue con él. La fe de la Iglesia lo dice con más cuidado: Dios puede sacar un bien incluso de las consecuencias de un mal.",
-        "Pablo lo resume así: Dios dispone todas las cosas para el bien de quienes lo aman. No dice que todo sea bueno, sino que nada queda fuera de su cuidado.",
-        "La bendición, en la enfermedad, no es la enfermedad misma: es que Dios no nos suelta en ella. El Catecismo reconoce que el mal sigue siendo un misterio, que solo se ilumina mirando a Jesús en la Cruz."
+        "Decir que Dios está presente en la enfermedad, la escasez o la muerte jamás significa creer que Él diseñe nuestro dolor para castigarnos ni que debamos fingir alegría cuando algo nos rompe. El mal sigue siendo mal, y el Catecismo enseña con hondura que su permisión es un misterio que solo se ilumina mirando a Jesús crucificado.",
+        "Lo que san Pablo afirma es distinto y mucho más firme: «Dios dispone todas las cosas para el bien de quienes lo aman». No dice que todo lo que pasa sea bueno de suyo, sino que nada queda fuera del alcance de su amor creador; hasta de las consecuencias de un mal, Dios sabe abrir un camino de vida, como hizo con la Cruz de su propio Hijo.",
+        "El mismo Pablo cuenta que suplicó tres veces al Señor que le quitara un «aguijón» que lo hería sin tregua. Dios no suprimió el aguijón, pero le respondió con otra clase de bendición: «Te basta mi gracia, porque mi fuerza se realiza en la debilidad». En la prueba, la bendición nunca es el golpe: es la mano que nos sostiene por dentro para que el golpe no nos destruya."
       ],
-      "a": "Si estás pasando por algo difícil, no te obligues a llamarlo bendición. Solo pídele a Dios que te deje ver dónde está contigo.",
-      "pregunta": "¿En qué momento difícil descubrí después que Dios no me había soltado?",
-      "transicion": "Pablo aprendió esto desde una cárcel.",
+      "a": "Si hoy atraviesas algo pesado, no te fuerces a llamarlo bueno; pídele sencillamente a Jesús reconocer cómo te está sosteniendo en medio de ello.",
+      "pregunta": "¿Cuándo experimenté que Dios no quitó de inmediato un problema, pero sí me dio fuerza para atravesarlo?",
+      "transicion": "Ese mismo Pablo aprendió, ya encadenado, a vivir libre tanto cuando falta como cuando sobra.",
       "ecos": [
         {
           "tipo": "Catecismo",
-          "t": "CCE 312-313 y 324 · La providencia y el mal",
-          "d": "El Catecismo enseña que Dios, en su providencia, puede sacar un bien de las consecuencias de un mal (312), que todo coopera al bien de los que lo aman (313, citando Rom 8,28) y que la permisión del mal es un misterio que Dios ilumina por medio de su Hijo, muerto y resucitado (324)."
+          "t": "CCE 312-313 y 324 · La providencia y el misterio del mal",
+          "d": "El Catecismo recuerda a José en Egipto y la Pasión de Cristo para mostrar que Dios puede sacar un bien de las consecuencias de un mal (312), cita Romanos 8,28 junto al testimonio de los santos (313) y afirma que este misterio solo se esclarece en Cristo muerto y resucitado (324)."
+        },
+        {
+          "tipo": "Biblia",
+          "t": "El aguijón de san Pablo (2 Co 12,7-10)",
+          "d": "Pablo pide tres veces ser librado —como Jesús ora tres veces en Getsemaní— y recibe una respuesta que transforma su debilidad en lugar de encuentro con la fuerza de Cristo."
         }
       ]
     },
     {
       "id": "P5",
       "t": "Saber vivir con mucho y con poco",
-      "refs": "Flp 4,10-13 · Prov 30,8-9",
+      "refs": "Flp 4,10-14 · Prov 30,8-9 · Dt 8,11-18",
       "p": [
-        "Pablo escribe a los filipenses desde la cárcel. Les dice que aprendió a estar contento en cualquier situación: sabe vivir con poco y sabe vivir con mucho, con el estómago lleno y con hambre. Y explica su secreto: todo lo puede en Cristo, que le da fuerzas.",
-        "El libro de los Proverbios guarda una oración muy parecida: no me des pobreza ni riquezas, solo lo necesario; no sea que, teniendo de sobra, me olvide de Dios, o que, siendo pobre, me vea tentado a robar.",
-        "El problema no es tener o no tener. La pregunta es si lo que tengo, mucho o poco, me acerca o me aleja de Dios."
+        "Desde la prisión, Pablo escribe a los filipenses que ha sido «iniciado en el secreto» de estar saciado y de tener hambre, de vivir en la abundancia y en la privación: «Todo lo puedo en Aquel que me fortalece». No es el orgullo estoico de quien dice no necesitar a nadie; líneas antes y después agradece con ternura la ayuda que esa comunidad le envió. A menudo, la bendición escondida en la estrechez llega a través de las manos concretas de los hermanos.",
+        "Pero fijémonos en la otra mitad de la frase: Pablo dice que también tuvo que aprender a vivir en la abundancia. El Deuteronomio advertía a Israel que la tentación más silenciosa llegaría cuando tuviera casas cómodas y mesas llenas, y empezara a pensar: «Mi propio poder y la fuerza de mi mano me dieron esta riqueza». La escasez duele, pero la abundancia suele anestesiarnos.",
+        "Por eso el libro de los Proverbios guarda una oración tan lúcida: «No me des pobreza ni riquezas; concédeme solo el pan necesario, no sea que, saciado, reniegue de ti diciendo \"¿quién es el Señor?\", o que, necesitado, robe». La cuestión decisiva no es cuánto tenemos hoy, sino hacia dónde inclina nuestro corazón lo que tenemos."
       ],
-      "a": "Mira con honestidad: ¿lo que tienes hoy te acerca a Dios o te distrae de Él?",
-      "pregunta": "¿Mi paz depende de cómo me va, o de con quién voy?",
-      "transicion": "De aquí nace una oración que cuesta trabajo decir.",
+      "a": "Revisa con honestidad tu momento actual: ¿lo que hoy tienes —mucho o poco— te despierta gratitud y cercanía, o te encierra en ti mismo?",
+      "pregunta": "¿Mi paz interior depende hoy de que mis cuentas y planes estén bajo control, o de saber con quién camino?",
+      "transicion": "De esta libertad interior brota una oración que todos conocemos de memoria, pero que cuesta la vida pronunciar de verdad.",
       "ecos": [
         {
           "tipo": "Padres de la Iglesia",
           "t": "San Agustín · Carta 130, a Proba",
-          "d": "Una viuda rica le pregunta a Agustín qué debe pedir en la oración. Él cita la oración de Proverbios 30,8 (ni pobreza ni riquezas) y la relaciona con «danos hoy nuestro pan». También recuerda Romanos 8,26: no sabemos pedir como conviene, y por eso el Espíritu nos ayuda (Carta 130, 4,9; 6,12; 12,22)."
+          "d": "Una viuda acaudalada de Roma le pregunta a Agustín cómo y qué debe pedir en la oración. Él le recuerda Proverbios 30,8 y el «danos hoy nuestro pan», enseñándole que la verdadera riqueza es desear la vida bienaventurada en Dios y dejar que el Espíritu eduque nuestros deseos (Carta 130, 4,9; 6,12; 12,22)."
         },
         {
           "tipo": "Santos",
           "t": "San Ignacio · Principio y fundamento",
-          "d": "En los Ejercicios Espirituales (n. 23) propone hacernos indiferentes, «en tal manera, que no queramos de nuestra parte más salud que enfermedad, riqueza que pobreza, honor que deshonor, vida larga que corta», deseando solo lo que más nos lleva al fin para el que fuimos creados."
+          "d": "En los Ejercicios Espirituales (n. 23) invita a la libertad interior para no buscar de nuestra parte «más salud que enfermedad, riqueza que pobreza, honor que deshonor, vida larga que corta», eligiendo en todo aquello que más nos conduce al amor para el que fuimos creados."
         }
       ]
     },
     {
       "id": "P6",
       "t": "La oración difícil",
-      "refs": "Lc 22,39-44 · CCE 2824",
+      "refs": "Lc 22,39-44 · Mc 14,35-36 · CCE 2824",
       "p": [
-        "En Getsemaní, Jesús pide primero que, si es posible, el Padre aparte de Él ese trago amargo. Y enseguida añade: pero que no se cumpla mi voluntad, sino la tuya.",
-        "Jesús no dejó de pedir. Nosotros tampoco tenemos que dejar de pedir salud, trabajo o consuelo. La oración difícil no sustituye la petición: la completa. Pido lo que deseo y le dejo a Dios la última palabra.",
-        "Santa Teresa lo rezó así: «Dadme riqueza o pobreza, dad consuelo o desconsuelo, dadme alegría o tristeza…» Y cerraba cada estrofa preguntando: «¿Qué mandáis hacer de mí?»"
+        "En el huerto de los Olivos, Jesús no esconde su miedo ni ahorra su súplica: cae en tierra, suda como gotas de sangre y pide que, si es posible, pase de Él esa copa. Pero san Marcos conserva la palabra con la que abre esa oración: «Abbá, Padre». Solo después de llamarlo así entrega el desenlace: «No se haga mi voluntad, sino la tuya». Nadie puede entregar su voluntad a un juez frío; solo se entrega así quien sabe que cae en manos de un Padre.",
+        "Tampoco nosotros tenemos que dejar de pedir salud, trabajo o consuelo creyendo que pedir es falta de fe. La oración difícil no cancela el deseo humano: lo dice entero y sin máscaras, y luego afloja el puño para dejarle a Dios la última palabra.",
+        "Y san Lucas anota en medio de la noche un detalle que casi siempre pasamos de largo: «Se le apareció un ángel del cielo que lo confortaba». El Padre no retiró el cáliz de la Pasión, pero tampoco abandonó a su Hijo solo en la agonía; le envió el aliento necesario para levantarse y seguir amando. Cuántas veces esa paz inexplicable en plena tormenta ha sido la bendición que no supimos nombrar."
       ],
-      "a": "Toma lo que más le estás pidiendo a Dios y agrégale con calma: «pero hágase tu voluntad».",
-      "pregunta": "¿Qué petición me costaría más terminar con «hágase tu voluntad»?",
-      "transicion": "En este tiempo de Adviento, una joven de Nazaret nos enseña cómo se dice.",
+      "a": "Pon nombre a lo que hoy pides con más insistencia y entrégaselo despacio al Padre añadiendo: «Tú ves más lejos que yo; hágase tu voluntad».",
+      "pregunta": "¿Qué petición concreta me cuesta más soltar hoy en manos de Dios?",
+      "transicion": "En el corazón del Adviento, una joven de Nazaret nos muestra el rostro luminoso de esa entrega.",
       "ecos": [
         {
           "tipo": "Santos",
-          "t": "Santa Teresa de Jesús · «Vuestra soy, para vos nací»",
-          "d": "En este poema, Teresa se entrega por completo y le dice a Dios que acepta lo que le dé: riqueza o pobreza, consuelo o desconsuelo, alegría o tristeza. Cada estrofa termina con la misma pregunta: «¿Qué mandáis hacer de mí?»"
+          "t": "Santa Teresa y Tomás de Kempis",
+          "d": "Santa Teresa rezaba en su poema «Vuestra soy»: «Dadme riqueza o pobreza, dad consuelo o desconsuelo… ¿Qué mandáis hacer de mí?». Y Kempis (Imitación de Cristo III,15) proponía empezar cada deseo diciendo: «Señor, tú sabes qué es lo mejor; haz esto o aquello según te agrade»."
         },
         {
           "tipo": "Santos",
-          "t": "Imitación de Cristo · Libro III, capítulo 15",
-          "d": "Tomás de Kempis propone una oración que empieza: «Señor, tú sabes lo que es mejor». Pide a Dios que dé lo que quiera, cuanto quiera y cuando quiera, y que haga con nosotros lo que sepa que es mejor para su honra."
+          "t": "San Carlos de Foucauld · Oración de abandono",
+          "d": "Meditando las palabras de Jesús en Getsemaní y en la Cruz, Carlos de Foucauld escribió en el desierto del Sahara: «Padre, me pongo en tus manos; haz de mí lo que quieras. Sea lo que sea, te doy gracias… con una infinita confianza, porque tú eres mi Padre»."
         }
       ]
     },
     {
       "id": "P7",
       "t": "Hágase en mí",
-      "refs": "Lc 1,26-38 · CCE 2827",
+      "refs": "Lc 1,26-38.42.45 · Lc 2,19 · CCE 2827",
       "p": [
-        "El 8 de diciembre celebramos a la Inmaculada Concepción. El evangelio de ese día es la Anunciación: María no lo entiende todo, pregunta cómo será posible, y al final responde: hágase en mí según tu palabra.",
-        "Aceptar la voluntad de Dios no es resignarse ni dejar de luchar. Es confiar en alguien que ya nos mostró hasta dónde nos ama: el amigo que se entregó por nosotros en la Cruz no nos va a dejar solos en lo que no entendemos.",
-        "La bendición más grande de la historia llegó en la pobreza de Belén. En Adviento esperamos a ese Dios que viene en lo pequeño."
+        "En vísperas de la Inmaculada Concepción volvemos la mirada a Nazaret. El anuncio del ángel cambia por completo la vida de María: ella se turba, pregunta con entera libertad cómo sucederá aquello y no recibe un calendario con todos los pasos resueltos —ni cómo lo entenderá José, ni el censo hacia Belén, ni el destierro en Egipto—. Recibe una sola promesa: el Espíritu vendrá sobre ella y para Dios nada es imposible.",
+        "Cuando María responde «hágase en mí según tu palabra», el verbo griego del evangelio no expresa una resignación triste de quien dice «ni modo, me aguanto», sino un deseo vivo y entero: ¡qué alegría que se cumpla en mí tu palabra! Aceptar la voluntad de Dios no apaga nuestras fuerzas; nos pone en camino confiando en el amigo que en la Cruz ya nos mostró cuánto nos ama.",
+        "Poco después, cuando nada externo delata todavía el milagro, Isabel la saluda uniéndolo todo: «Bendita tú entre las mujeres… y dichosa tú que has creído». María guarda y medita en su corazón lo que aún no alcanza a descifrar, hasta que en la pequeñez de un pesebre nace la bendición más grande de la historia. Así entramos también nosotros al Adviento: aprendiendo a bendecir a un Dios que ya está obrando aunque apenas veamos el comienzo."
       ],
-      "a": "Antes de dormir, di con María: «Hágase en mí según tu palabra».",
-      "pregunta": "¿Qué parte de mi vida todavía no le he entregado a Dios por miedo a lo que pueda pedirme?",
-      "transicion": "Ahora vamos a conversar sobre lo que este recorrido toca en nuestra vida.",
+      "a": "Antes de dormir, repasa tu día con María y di sin prisa: «Hágase en mí según tu palabra».",
+      "pregunta": "¿Qué parte de mi futuro o de mi presente sigo reteniendo por miedo a lo que Dios pueda hacer con ella?",
+      "transicion": "Antes de pasar a los grupos pequeños, escuchemos en silencio la oración de hoy para dejar que sus palabras abran nuestra conversación.",
       "ecos": [
         {
           "tipo": "Liturgia",
-          "t": "La Inmaculada Concepción",
-          "d": "La solemnidad del 8 de diciembre cae en pleno Adviento. Su evangelio es Lucas 1,26-38. El Catecismo, al explicar la petición «hágase tu voluntad», recuerda a la Madre de Dios y su respuesta (CCE 2827, que cita Lc 1,38)."
+          "t": "La Inmaculada Concepción en pleno Adviento",
+          "d": "La solemnidad del 8 de diciembre proclama Lucas 1,26-38. Al explicar la petición «hágase tu voluntad» del Padre Nuestro, el Catecismo une la oración de Jesús en Getsemaní con el sí de María en Nazaret (CCE 2824 y 2827)."
+        },
+        {
+          "tipo": "Contexto bíblico",
+          "t": "Un «hágase» de deseo, no de resignación",
+          "d": "En Lucas 1,38 María emplea el modo optativo griego (génoitó moi), que expresa acogida deseosa y confiada, no sometimiento pasivo. Y en Lucas 1,45 y 2,19 aparece la bienaventuranza de creer antes de ver el desenlace, guardando la obra de Dios en el corazón."
         }
       ]
     }
   ],
   "preparar": {
-    "pregunta": "¿Qué le pido a Dios con más frecuencia, y cómo reaccionaría si su respuesta fuera distinta?",
-    "practica": "Busca unos minutos de tranquilidad y lee Job 1,20-22 y Filipenses 4,10-13. Recuerda algo que en su momento viviste como pérdida y que hoy ves de otra manera.",
-    "cierre": "Lleva una pregunta abierta al encuentro. No necesitas preparar una respuesta para compartir."
+    "pregunta": "¿Qué le pido a Dios con más frecuencia, y qué pasa en mi corazón cuando su respuesta tarda o llega distinta?",
+    "practica": "Busca unos minutos de calma y lee Filipenses 4,10-13 junto con Job 1,20-22 y 42,1-6. Trae a la memoria una etapa que en su momento viviste como pérdida o demora y que hoy miras con otros ojos.",
+    "cierre": "Lleva una pregunta honesta al encuentro; no hace falta tener todo resuelto para compartir."
   },
   "semana": {
     "pregunta": "¿Puedo decirle a Dios «gracias» también por lo que todavía no entiendo?",
-    "practica": "Cada noche nombra dos cosas del día: una bendición fácil de reconocer y una difícil. Termina con las palabras de san Juan Crisóstomo: «Gloria a Dios por todo».",
-    "cierre": "Vuelve al punto que más te acompañó. Puedes retomar estas preguntas personalmente o con alguien de confianza."
+    "practica": "Cada noche nombra tres cosas concretas del día: una bendición cotidiana que sueles dar por sentada, un momento donde necesitaste que te bastara su gracia y una petición que quieras soltar en sus manos. Termina diciendo: «Gloria a Dios por todo».",
+    "cierre": "Vuelve al punto o a la línea de la oración que más te tocó. Puedes retomarlo a solas o conversarlo con alguien de confianza."
   },
   "dinamica": {
     "duracion": 60,
@@ -1060,27 +1085,27 @@ window.LECCIONES = {
       {
         "min": 7,
         "t": "Apertura y lectura",
-        "d": "Recuperar el camino: el desierto, la amistad, la luz, la entrega y ahora la confianza. Escuchar dos o tres intervenciones y leer Filipenses 4,10-13. Los tiempos son una propuesta ajustable."
+        "d": "Recuperar el hilo del camino: desierto, amistad, luz, entrega en la Cruz y ahora confianza en lo que no vemos. Escuchar dos o tres intervenciones y leer Filipenses 4,10-13. Los tiempos son una propuesta ajustable."
       },
       {
         "min": 28,
-        "t": "Exposición por puntos",
-        "d": "Cuatro minutos por punto: lo que ve un niño, la bendición más allá de la abundancia, Dios en lo sencillo, el cuidado al hablar del dolor, vivir con mucho y con poco, la oración difícil y el «hágase» de María."
+        "t": "Exposición en tres movimientos",
+        "d": "Cuatro minutos por punto: abrir la mirada más allá del instante y de la abundancia (puntos 1 a 3), sostenerse en la herida y en el tener (puntos 4 y 5), y pasar de la oración difícil al «hágase» de María (puntos 6 y 7). Al cerrar el punto 7, leer una primera vez en voz alta la oración del encuentro."
       },
       {
         "min": 15,
         "t": "Grupos pequeños",
-        "d": "Grupos de 3 a 5 personas. Una sola ronda con cuatro preguntas; se puede pasar una pregunta y escuchar."
+        "d": "Grupos de 3 a 5 personas. Una sola ronda con cuatro preguntas, dejando resonar también la oración recién escuchada; se puede pasar una pregunta y escuchar."
       },
       {
         "min": 4,
         "t": "Puesta en común",
-        "d": "Una idea voluntaria por grupo. No relatar experiencias personales ajenas. Recoger dos o tres coincidencias sin comentar cada intervención."
+        "d": "Una idea o descubrimiento voluntario por grupo, sin contar confidencias ajenas. Recoger dos o tres ecos comunes sin comentar cada intervención."
       },
       {
         "min": 6,
         "t": "Oración de entrega",
-        "d": "Un minuto de silencio con la intención de aceptar por completo la voluntad de Dios. Rezar juntos, despacio, la oración de la sesión, y terminar con «Gloria a Dios por todo»."
+        "d": "Un minuto de silencio para poner en manos del Padre aquello de lo que conversamos. Volver a rezar juntos, despacio y a una sola voz, la oración de la sesión, cerrando con «Gloria a Dios por todo»."
       }
     ],
     "rondas": [
@@ -1089,10 +1114,10 @@ window.LECCIONES = {
         "sub": "Puntos 1 a 7",
         "min": 15,
         "q": [
-          "¿Qué bendición reconoces hoy que, cuando llegó, no parecía bendición?",
-          "¿Qué te cuesta más decirle a Dios: «dame» o «hágase tu voluntad»?",
-          "¿En qué situación actual te cuesta ver la presencia de Dios?",
-          "De la oración de hoy, ¿qué frase te costaría más decir de corazón?"
+          "¿Qué bendición reconoces hoy en tu historia que, cuando llegó, no parecía bendición?",
+          "¿Dónde te cuesta más descubrir a Dios: cuando algo falta y duele, o cuando todo va bien y la costumbre te adormece?",
+          "En lo que estás viviendo hoy, ¿dónde necesitas pedir ese «te basta mi gracia» o ese consuelo en el huerto aunque el problema aún siga ahí?",
+          "De la oración que acabamos de escuchar, ¿qué línea te da más paz hoy y cuál te costaría más decir de corazón?"
         ]
       }
     ],
@@ -1105,22 +1130,22 @@ window.LECCIONES = {
   },
   "coordinacion": {
     "preparacion": [
-      "Lee previamente Job 1,20-22; Filipenses 4,10-13; Lucas 22,39-44 y Lucas 1,26-38. Para el contexto del domingo, revisa 2 Pedro 3,8-14 y Marcos 1,1-8.",
-      "Intención: ampliar nuestra idea de bendición más allá de la abundancia y orar juntos por aceptar por completo la voluntad de Dios.",
-      "Es la sesión previa al II domingo de Adviento (6 de diciembre) y a la Inmaculada Concepción (8 de diciembre).",
-      "Cuidado pastoral: puede haber en el grupo personas enfermas, en duelo o con problemas económicos. No presentes el sufrimiento como castigo ni como algo que deban celebrar. Aceptar la voluntad de Dios no es resignarse, y pedir salud o trabajo sigue siendo bueno: Jesús también pidió en Getsemaní.",
-      "Los 60 minutos y su reparto son una propuesta. Conserva espacio real para la conversación en pequeños grupos."
+      "Lee previamente Filipenses 4,10-14; Job 1,20-22 y 42,1-6; 2 Corintios 12,7-10; Lucas 22,39-44 y Lucas 1,26-38.45. Para el marco litúrgico del domingo, revisa Isaías 40,1-11 y 2 Pedro 3,8-14.",
+      "Cuida el hilo narrativo en tres movimientos para que los 7 puntos suenen como un solo viaje: 1) despertar la mirada más allá del instante, de la prosperidad y de la costumbre (P1–P3); 2) descubrir cómo nos sostiene Dios en el dolor y cómo vivir libres con mucho o con poco (P4–P5); 3) responder con la oración confiada de Jesús en Getsemaní y el «hágase» activo de María (P6–P7).",
+      "Es la sesión previa al II domingo de Adviento del Ciclo B (6 de diciembre) y a la solemnidad de la Inmaculada Concepción (8 de diciembre).",
+      "Cuidado pastoral indispensable: puede haber en el grupo personas enfermas, en duelo, buscando trabajo o atravesando sequedad. Nunca presentes el dolor como castigo ni como algo que haya que celebrar. Recuerda que Job lloró y preguntó «¿por qué?», que Jesús pidió apartar el cáliz y que la bendición en la prueba no es la herida, sino que Dios no nos suelta en ella.",
+      "Lee la oración de la sesión dos veces en momentos distintos: primero tú en voz alta justo antes de los grupos pequeños (para que alimente la cuarta pregunta) y al final todos juntos como oración de entrega."
     ],
     "apertura": [
-      "En el desierto reconocimos nuestra necesidad de Dios. Después Jesús nos ofreció su amistad, vimos cómo esa amistad ilumina nuestra mirada y, en la Cruz, descubrimos hasta dónde se entrega.",
-      "Hoy, en Adviento, damos un paso más: si el amigo dio la vida por nosotros, podemos confiar en Él aun en lo que no entendemos. Vamos a hablar de las bendiciones que no vemos y a hacer juntos una oración difícil."
+      "En el desierto reconocimos nuestra fragilidad y necesidad de Dios. Después Jesús nos llamó amigos, dejó que su luz transformara nuestra mirada y, en la Cruz, nos mostró que su amistad llega hasta dar la vida.",
+      "Hoy, ya dentro del Adviento, entramos en una pregunta muy real: si ese amigo nos ama así, ¿cómo aprender a reconocer sus bendiciones cuando nuestra historia tarda, cuando lo cotidiano nos distrae o cuando algo nos duele y no lo entendemos?"
     ],
-    "preguntaInicial": "Cuando oyes «Dios me bendijo», ¿en qué piensas primero?",
-    "indicacionLectura": "Escucha dos o tres intervenciones. Introduce la lectura: Pablo escribe desde la cárcel a una comunidad que lo ayudó. Lean Filipenses 4,10-13 en la Biblia que utilice la comunidad. Deja unos segundos de silencio.",
-    "instruccionesGrupos": "Cada quien puede compartir hasta donde se sienta cómodo. También pueden pasar una pregunta y simplemente escuchar. Procuremos comprender a quien habla, sin juzgar ni ofrecer consejos que no nos haya pedido. Lo personal que alguien comparta se queda en el grupo.",
-    "puestaComun": "Invita a cada grupo a compartir voluntariamente una idea del tema que les haya ayudado, sin relatar experiencias personales ajenas. Recoge dos o tres coincidencias; no hace falta comentar cada intervención.",
-    "cierre": "Hoy miramos las bendiciones que no vemos: Dios ve más allá de nuestro momento, está en lo sencillo y en lo grandioso, y no nos suelta ni en la abundancia ni en la escasez. Seguimos pidiendo con confianza de hijos, y aprendemos a dejarle a Él la última palabra.",
-    "silencio": "Invita a un minuto de silencio con esta intención: Señor, enséñame a aceptar tu voluntad por completo. Después recen juntos, despacio, la oración de la sesión."
+    "preguntaInicial": "Cuando escuchas a alguien decir «Dios me bendijo mucho», ¿en qué solemos pensar casi de inmediato?",
+    "indicacionLectura": "Escucha dos o tres respuestas breves. Introduce la lectura: vamos a escuchar a alguien que habla de bendición y fortaleza no desde la comodidad, sino encadenado en una prisión, agradeciendo a la comunidad que no lo dejó solo. Lean Filipenses 4,10-13 en la Biblia que use el grupo y guarda unos segundos de silencio.",
+    "instruccionesGrupos": "Antes de pasar a los grupos, lee en voz alta, despacio, la oración completa de esta sesión e invita a notar qué frase les da paz y cuál les cuesta pronunciar. Luego recuerda los acuerdos: cada quien comparte hasta donde se sienta cómodo, se vale decir «paso», y escuchamos sin aconsejar ni corregir las heridas del otro.",
+    "puestaComun": "Invita a cada grupo a regalar voluntariamente una sola luz o descubrimiento que les haya ayudado, cuidando siempre la confidencialidad de las historias personales. Recoge dos o tres resonancias comunes sin alargar comentarios.",
+    "cierre": "Hoy recorrimos un camino hacia las bendiciones que no vemos: del reverso lleno de nudos a la paciencia de Dios; del regalo material al Rostro que permanece como descubrió Job; de la distracción cotidiana a la gracia que sostiene en la debilidad, hasta decir «Abbá» en el huerto y «hágase» con María en Nazaret.",
+    "silencio": "Invita a un minuto de silencio para poner nombre a aquello que hoy cada quien quiere confiar por completo a la voluntad del Padre. Después recen juntos, sin prisa, la oración del encuentro, ahora haciéndola propia después de haber conversado."
   },
   "oracion": [
     "Señor, tú que ves más allá de lo que yo alcanzo a ver,",
@@ -1142,43 +1167,52 @@ window.LECCIONES = {
     "gloria a Dios por todo.",
     "Amén."
   ],
-  "puente": "Navidad: ¿qué nos dice que la bendición más grande haya llegado en la pobreza de Belén?",
+  "puente": "Navidad: ¿qué nos revela de Dios que su bendición más grande haya llegado escondida en la pobreza de Belén?",
   "audios": [],
   "videos": [],
   "materiales": [
     {
       "tipo": "Biblia",
       "h": "Lee los pasajes",
-      "t": "Job 1,20-22 y Filipenses 4,10-13",
-      "d": "Lectura base: Pablo aprendió a vivir con mucho y con poco. Job bendice a Dios cuando lo pierde todo.",
+      "t": "Filipenses 4,10-13 y Job 1,20-22; 42,1-6",
+      "d": "Lectura base: Pablo es iniciado desde la cárcel en el secreto de vivir con mucho y con poco; Job pasa de bendecir entre lágrimas a ver a Dios con sus propios ojos.",
       "url": "https://bible.usccb.org/bible/philippians/4",
       "boton": "Abrir Filipenses 4"
     }
   ],
-  "notaBiblia": "La lectura base es Filipenses 4,10-13. El salmo del domingo aparece como 84 en algunas Biblias y como 85 en otras. Los demás pasajes son apoyos; no hace falta leerlos todos durante el encuentro.",
+  "notaBiblia": "La lectura base para abrir el encuentro es Filipenses 4,10-13, acompañada en la guía por Job 1,20-22 y 42,1-6. El salmo del domingo aparece como 84 en algunas Biblias y como 85 en otras. Los demás pasajes sostienen el recorrido; no hace falta leerlos todos en la reunión.",
   "fuentes": [
-    { "t": "Biblia · Filipenses 4", "d": "Filipenses 4,10-13: Pablo sabe vivir en la abundancia y en la escasez.", "url": "https://bible.usccb.org/bible/philippians/4" },
-    { "t": "Biblia · Job 1", "d": "Job 1,20-22: «El Señor ha dado; el Señor ha quitado».", "url": "https://bible.usccb.org/bible/job/1" },
-    { "t": "Biblia · Lucas 22", "d": "Lucas 22,39-44: la oración de Jesús en Getsemaní.", "url": "https://bible.usccb.org/bible/luke/22" },
-    { "t": "Biblia · Lucas 1", "d": "Lucas 1,26-38: la Anunciación; evangelio de la Inmaculada Concepción.", "url": "https://bible.usccb.org/bible/luke/1" },
-    { "t": "Lecturas del II domingo de Adviento", "d": "6 de diciembre de 2026: Isaías 40, Salmo 85, 2 Pedro 3 y Marcos 1.", "url": "https://www.ewtn.com/es/catolicismo/lecturas/2026-12-06" },
-    { "t": "Catecismo de la Iglesia Católica · 312-313, 324 y 2822-2827", "d": "La providencia y el mal; la petición «hágase tu voluntad».", "url": "https://www.vatican.va/archive/catechism_sp/index_sp.html" },
-    { "t": "San Agustín · Carta 130, a Proba", "d": "Sobre qué pedir en la oración (en inglés, New Advent).", "url": "https://www.newadvent.org/fathers/1102130.htm" },
-    { "t": "Paladio · Diálogo sobre la vida de san Juan Crisóstomo", "d": "Cap. XI: su muerte y sus últimas palabras (en inglés).", "url": "https://tertullian.org/fathers/palladius_dialogus_02_text.htm" },
-    { "t": "San Ignacio de Loyola · Principio y fundamento", "d": "Ejercicios Espirituales, n. 23.", "url": "https://loyola.global/es/descargas/send/4-oraciones/63-principio-y-fundamento-san-ignacio-de-loyola" },
-    { "t": "Santa Teresa de Jesús · «Vuestra soy, para vos nací»", "d": "Poema de entrega a la voluntad de Dios.", "url": "https://www.diocesisdesalamanca.com/wp-content/uploads/2023/01/santa-teresa2.pdf" }
+    { "t": "Biblia · Filipenses 4", "d": "Filipenses 4,10-14: el secreto de Pablo en la abundancia y en la escasez, sostenido por Cristo y por la comunidad.", "url": "https://bible.usccb.org/bible/philippians/4" },
+    { "t": "Biblia · Job 1 y Job 42", "d": "Del despojo inicial (1,20-22) al encuentro cara a cara antes de recuperar sus bienes (42,1-6).", "url": "https://bible.usccb.org/bible/job/42" },
+    { "t": "Biblia · Génesis 50", "d": "Génesis 50,20 (y 45,5-8): José descubre tras veinte años cómo Dios transformó el mal en salvación.", "url": "https://bible.usccb.org/bible/genesis/50" },
+    { "t": "Biblia · 2 Corintios 12", "d": "2 Corintios 12,7-10: el aguijón de Pablo y la gracia cuya fuerza se realiza en la debilidad.", "url": "https://bible.usccb.org/bible/2corinthians/12" },
+    { "t": "Biblia · Lucas 22 y Lucas 1", "d": "La agonía y el ángel en Getsemaní (Lc 22,39-44) y el «hágase» confiado de María (Lc 1,26-38.45).", "url": "https://bible.usccb.org/bible/luke/22" },
+    { "t": "Lecturas del II domingo de Adviento (Ciclo B)", "d": "6 de diciembre de 2026: Isaías 40,1-11; Salmo 85; 2 Pedro 3,8-14 y Marcos 1,1-8.", "url": "https://www.ewtn.com/es/catolicismo/lecturas/2026-12-06" },
+    { "t": "Catecismo de la Iglesia Católica · 312-313 y 324", "d": "La providencia divina, José en Egipto, la Cruz y el misterio de la permisión del mal.", "url": "https://www.vatican.va/archive/catechism_sp/p1s2c1p1_sp.html" },
+    { "t": "Catecismo de la Iglesia Católica · 2824-2827", "d": "«Hágase tu voluntad»: la oración de Jesús en Getsemaní y la respuesta de María en la Anunciación.", "url": "https://www.vatican.va/archive/catechism_sp/p4s2a3_sp.html" },
+    { "t": "San Agustín · Carta 130, a Proba", "d": "Cómo educar el deseo en la oración a la luz de Proverbios 30,8 y del Padre Nuestro (en inglés, New Advent).", "url": "https://www.newadvent.org/fathers/1102130.htm" },
+    { "t": "Paladio · Diálogo sobre la vida de san Juan Crisóstomo", "d": "Cap. XI: su destierro final y su oración constante: «Gloria a Dios por todo» (en inglés).", "url": "https://tertullian.org/fathers/palladius_dialogus_02_text.htm" },
+    { "t": "San Ignacio de Loyola · Principio y fundamento", "d": "Ejercicios Espirituales, n. 23: libertad interior ante salud o enfermedad, riqueza o pobreza.", "url": "https://loyola.global/es/descargas/send/4-oraciones/63-principio-y-fundamento-san-ignacio-de-loyola" },
+    { "t": "Santa Teresa de Jesús · «Vuestra soy, para vos nací»", "d": "Poema de entrega plena: «¿Qué mandáis hacer de mí?».", "url": "https://www.diocesisdesalamanca.com/wp-content/uploads/2023/01/santa-teresa2.pdf" },
+    { "t": "San Carlos de Foucauld · Oración de abandono", "d": "«Padre, me pongo en tus manos; haz de mí lo que quieras. Sea lo que sea, te doy gracias».", "url": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20051113_de-foucauld_sp.html" }
   ],
   "biblia": [
-    ["Flp 4,10-13", "Saber vivir con mucho y con poco"],
-    ["Job 1,20-22", "El Señor ha dado; el Señor ha quitado"],
-    ["Is 55,8-9", "Mis caminos no son sus caminos"],
-    ["2 Pe 3,8-9", "Un día es como mil años"],
+    ["Flp 4,10-14", "Iniciado en vivir con mucho y con poco"],
+    ["Job 1,20-22", "El Señor dio, el Señor quitó"],
+    ["Job 42,1-6", "Ahora te han visto mis ojos"],
+    ["Nm 6,24-26", "El Señor vuelva su rostro hacia ti"],
+    ["Is 55,8-9", "Mis caminos son más altos"],
+    ["2 Pe 3,8-9", "La paciencia del Señor"],
+    ["Gn 50,20", "Dios lo pensó para bien"],
     ["Is 40,1-11", "Consuelen a mi pueblo"],
-    ["Mc 1,1-8", "Juan en el desierto"],
-    ["Rom 8,28", "Todo para el bien de los que aman a Dios"],
+    ["Sal 85,9-14", "La fidelidad brota de la tierra"],
+    ["Mc 1,1-8", "Comienzo de la Buena Noticia en el desierto"],
+    ["Rom 8,28", "Todo coopera al bien de quienes lo aman"],
+    ["2 Co 12,7-10", "Te basta mi gracia en la debilidad"],
     ["Prov 30,8-9", "Ni pobreza ni riquezas"],
-    ["Lc 22,39-44", "No se haga mi voluntad, sino la tuya"],
-    ["Lc 1,26-38", "Hágase en mí según tu palabra"]
+    ["Dt 8,11-18", "No olvidar a Dios en la abundancia"],
+    ["Lc 22,39-44", "No mi voluntad, sino la tuya; el ángel en el huerto"],
+    ["Lc 1,26-38.45", "Hágase en mí · Dichosa la que creyó"]
   ]
 }
 };
