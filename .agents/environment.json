@@ -1,0 +1,9 @@
+{
+  "install": "sed -i '/case \\$- in/,/esac/d' ~/.bashrc 2>/dev/null || true && (command -v wrangler >/dev/null 2>&1 || npm install -g wrangler --allow-scripts=esbuild,workerd --no-fund --no-audit) && (command -v cwebp >/dev/null 2>&1 || (sudo DEBIAN_FRONTEND=noninteractive apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq webp)) && node --check datos/grupo.js && node --check datos/lecciones.js && jq empty iglesias/iglesias.json iglesias/visitas.json",
+  "terminals": [
+    {
+      "name": "Static Server",
+      "command": "python3 -m http.server 8000"
+    }
+  ]
+}
