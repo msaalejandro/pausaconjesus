@@ -272,8 +272,17 @@ button{font:inherit; color:inherit}
 .trad p{margin:0; font-size:1.02rem; max-width:66ch}
 .trad .tw{grid-column:1/-1; border-top:1px solid var(--line); padding-top:.8rem}
 .trad .tw p{font-size:1.1rem}
+.ecum{margin-top:1.4rem; background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--teal); border-radius:12px; padding:1rem 1.3rem}
+.ecum summary{cursor:pointer; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:1rem; font-family:var(--display); font-weight:600; font-size:1.3rem; line-height:1.25; color:var(--ink)}
+.ecum summary::-webkit-details-marker{display:none}
+.ecum summary::after{content:"+"; font-family:var(--label); font-weight:700; font-size:1.25rem; color:var(--teal); flex:none}
+.ecum[open] summary::after{content:"−"}
+.ecum-body{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem 2rem; margin-top:1rem; padding-top:1rem; border-top:1px solid var(--line)}
+.ecum-col h5{margin:0 0 .35rem; font-family:var(--label); font-weight:700; letter-spacing:.08em; font-size:.82rem; color:var(--teal)}
+.ecum-col p{margin:0; font-size:1rem; max-width:62ch}
 @media (max-width: 900px){
   .trad .tg{grid-template-columns:minmax(0,1fr)}
+  .ecum-body{grid-template-columns:minmax(0,1fr)}
   .fgrid{grid-template-columns:minmax(0,1fr)}
   .foot{grid-template-columns:minmax(0,1fr)}
   .intro{grid-template-columns:minmax(0,1fr)}
@@ -430,7 +439,12 @@ const GLOSS = {
   sinopticos:['Sinópticos','Nombre que se da a los evangelios de Mateo, Marcos y Lucas, porque, puestos en columnas paralelas, se pueden «mirar juntos» (en griego, <i>synopsis</i>): cuentan muchas escenas con palabras y orden muy parecidos.'],
   tradiciones:['Tradición y tradiciones','La Tradición, con mayúscula, es la que viene de los apóstoles y transmite lo que recibieron de Jesús y aprendieron por el Espíritu Santo. El Catecismo pide distinguir de ella las «tradiciones» teológicas, disciplinares, litúrgicas o devocionales nacidas con el tiempo en las Iglesias locales, que pueden mantenerse, modificarse o abandonarse bajo la guía del Magisterio (n. 83).'],
   apocrifos:['Apócrifos','Escritos antiguos sobre Jesús, María o los apóstoles que la Iglesia no reconoció como inspirados y no forman parte de la Biblia. Algunos conservan tradiciones valiosas; otros contienen ideas contrarias a la fe.'],
-  sanedrin:['Sanedrín','Consejo supremo judío en Jerusalén, presidido por el sumo sacerdote. Tenía autoridad religiosa y judicial; según Jn 18,31, bajo Roma no podía aplicar la pena de muerte.']
+  sanedrin:['Sanedrín','Consejo supremo judío en Jerusalén, presidido por el sumo sacerdote. Tenía autoridad religiosa y judicial; según Jn 18,31, bajo Roma no podía aplicar la pena de muerte.'],
+  didache:['Didaché','«Enseñanza de los Doce Apóstoles», breve manual cristiano de finales del siglo I. Documenta el bautismo trinitario, la Eucaristía del domingo y el orden de los ministerios en las primeras comunidades.'],
+  sucesion_apostolica:['Sucesión apostólica','Transmisión continua de la misión y la autoridad de los apóstoles a los obispos mediante la imposición de manos, para custodiar fielmente el Evangelio recibido de Cristo (Catecismo, nn. 77 y 861).'],
+  padres_iglesia:['Padres de la Iglesia','Pastores y escritores cristianos de los primeros siglos —como Clemente de Roma, Ignacio de Antioquía, Justino o Ireneo— cuyo testimonio muestra cómo entendía y vivía la fe la Iglesia primitiva.'],
+  canon_biblico:['Canon bíblico','Lista oficial de los libros que la Iglesia reconoce como inspirados por Dios y norma de fe: 46 del Antiguo Testamento y 27 del Nuevo Testamento, 73 en total.'],
+  sola_scriptura:['Sola Scriptura','Principio de la Reforma protestante (siglo XVI) según el cual la Biblia es la única autoridad suprema para la fe cristiana, por encima de la Tradición y del Magisterio de la Iglesia.']
 };
 
 // Map places: [lat, lon, label side]
@@ -1670,6 +1684,127 @@ const CHAPTERS = [
       pregunta:'Jesús está a la puerta y llama. ¿Qué nos impide abrirle del todo?'}
     ]
    }},
+  {n:8, title:'Continuidad Histórica de la Iglesia (Siglo I – Siglo XXI)', short:'Iglesia histórica', ready:true, sessions:'dos sesiones',
+   range:[40,2030], ticks:[100,500,1000,1500,2000], span:'1,975 AÑOS',
+   verse:['Tú eres Pedro, y sobre esta piedra edificaré mi Iglesia, y el poder de la muerte no prevalecerá contra ella.','Mt 16,18'],
+   ecumNote:{
+    title:'¿Cómo leen estos hechos otras ramas cristianas?',
+    items:[
+     {label:'Ortodoxos (1054)', text:'Comparten los mismos datos del primer milenio y la [[sucesion_apostolica|sucesión apostólica]], así como los primeros siete concilios ecuménicos; debaten el alcance de la jurisdicción papal sobre las demás Iglesias.'},
+     {label:'Protestantes (1517)', text:'Reconocen muchas fuentes históricas de los primeros siglos, pero aplican el principio de [[sola_scriptura|Sola Scriptura]] (la Biblia por encima de la institución) y entienden la sucesión como fidelidad doctrinal más que continuidad episcopal.'}
+    ]
+   },
+   events:[
+    {id:'menciones_externas', lane:'mundo', date:'c. 49–64 d.C.', y:56, title:'Primeras menciones externas en Roma',
+     cert:'firme', certNote:'Testimonios independientes de historiadores romanos y judíos conservados en manuscritos antiguos.',
+     med:{on:['roma','jerusalen'], caption:'De Judea a la capital del Imperio en menos de veinte años'},
+     que:'Fuentes no cristianas confirman la existencia de Jesús, su ejecución bajo [[prefecto|Poncio Pilato]] y la presencia de una comunidad cristiana numerosa en Roma en menos de dos décadas tras la Pascua.',
+     cita:'Suetonio (Vida de Claudio 25, 4; Vida de Nerón 16, 2) · Tácito (Anales XV, 44) · Flavio Josefo (Antigüedades Judías XVIII y XX) · Plinio el Joven (Epístola X, 96)', citaFuente:true,
+     contexto:'Suetonio registra la expulsión de judíos de Roma hacia el 49 d.C. por disturbios ligados a «Cresto». Tácito relata el incendio de Roma del 64 d.C. y explica que Nerón culpó a los cristianos —«una multitud ingente»—, cuyo fundador, Cristo, había sido ejecutado por Pilato en Judea. [[josefo|Flavio Josefo]] menciona a Jesús y el martirio de Santiago; Plinio el Joven, hacia el 112, describe ante Trajano cómo los cristianos se reunían antes del alba para cantar a Cristo como a un dios.',
+     importa:'Muestra que el cristianismo no nació como un mito tardío ni en un rincón aislado: sus huellas quedaron grabadas en la historia civil del Imperio romano desde la primera generación.',
+     at:{ref:'Is 49,6', q:'Te hago luz de las naciones, para que mi salvación alcance hasta el confín de la tierra.', p:'Lo que los profetas anunciaron para Israel se cumple cuando el Evangelio llega al corazón mismo del Imperio.'},
+     ig:{ref:'Catecismo, n. 423', p:'La Iglesia confiesa que Jesús nació, vivió y murió en un tiempo concreto de la historia humana, bajo el poder de Roma, y que desde entonces el anuncio de su resurrección se extendió por todas las naciones.'},
+     pregunta:'¿Qué nos dice que historiadores que no creían en Jesús confirmen su ejecución y la rápida expansión de su comunidad?'},
+
+    {id:'pedro_roma', lane:'iglesia', date:'c. 60–67 d.C.', y:64, title:'Pedro en Roma y su martirio',
+     cert:'firme', certNote:'Atestiguado por la Escritura, por Clemente de Roma (c. 96) y por la tradición unánime antigua: ninguna otra ciudad reclamó la tumba de Pedro.',
+     med:{on:['roma','jerusalen'], caption:'Pedro llega a Roma, la «Babilonia» de su primera carta'},
+     que:'Pedro escribe desde «Babilonia» —nombre en clave para Roma— y sufre el martirio en la colina Vaticana durante la persecución de Nerón (c. 64–67 d.C.). Pablo es decapitado en la vía Ostiense. Ninguna otra ciudad de la antigüedad reclamó jamás poseer la tumba de Pedro.',
+     cita:'1 Pedro 5, 13 · Clemente de Roma (1 Clem. 5) · Dionisio de Corinto (c. 170)', citaFuente:true,
+     contexto:'Tras el incendio de Roma en el año 64, Nerón desató la primera persecución imperial contra los cristianos, ejecutándolos en los jardines imperiales de la colina del Vaticano. Alrededor del año 96, Clemente de Roma recuerda a los corintios el ejemplo reciente de «los buenos apóstoles» Pedro y Pablo, que dieron testimonio hasta la muerte entre ellos; hacia el 170, Dionisio de Corinto confirma que ambos fundaron y enseñaron juntos en Roma y allí sufrieron el martirio.',
+     importa:'Explica por qué la sede de Roma quedó ligada para siempre al ministerio de Pedro y Pablo. La fe cristiana en Roma no se apoya en una idea abstracta, sino en la sangre de los apóstoles.',
+     at:{ref:'Jn 21,18-19', q:'Otro te ceñirá y te llevará adonde no quieras ir.', p:'El evangelio de Juan ya alude al martirio con que Pedro glorificaría a Dios al final de su vida.'},
+     ig:{ref:'Catecismo, nn. 881–882', p:'El Señor hizo de Simón Pedro la roca de su Iglesia y le confió las llaves. Este oficio pastoral continúa en el Obispo de Roma, sucesor de Pedro.'},
+     pregunta:'Pedro pasó de negar a Jesús por miedo a dar la vida por Él en Roma. ¿Qué transforma así a una persona?'},
+
+    {id:'didache_clemente', lane:'iglesia', date:'c. 70–100 d.C.', y:96, title:'Primer manual litúrgico y sucesión apostólica',
+     cert:'firme', certNote:'Textos conservados de finales del siglo I, contemporáneos o inmediatamente posteriores a los últimos escritos del Nuevo Testamento.',
+     med:{on:['roma','corinto','antioquia'], caption:'Clemente escribe desde Roma a la comunidad de Corinto hacia el año 96'},
+     que:'La [[didache|Didaché]] documenta el bautismo trinitario, la Eucaristía dominical y los ministerios de obispos y diáconos. Hacia el año 96, Clemente —cuarto obispo de Roma— interviene ante una división en Corinto y formula el principio de [[sucesion_apostolica|sucesión apostólica]]: los apóstoles dispusieron que, al morir ellos, otros varones probados los sucedieran.',
+     cita:'Didaché · Clemente de Roma (1 Clem. 44, 1–2)', citaFuente:true,
+     contexto:'Incluso mientras vivía el apóstol Juan, la Iglesia ya tenía una estructura reconocible. La Didaché enseña a bautizar en el nombre del Padre, del Hijo y del Espíritu Santo y a reunirse «el día del Señor» para partir el pan. Cuando en Corinto destituyeron injustamente a sus presbíteros, acudieron o recibieron la corrección fraterna de la Iglesia de Roma, que recordó que el ministerio viene de Cristo a través de los apóstoles.',
+     importa:'Muestra que los sacramentos, el domingo y la autoridad pastoral no fueron inventos tardíos de siglos posteriores, sino la vida ordinaria de la primera generación cristiana.',
+     at:{ref:'Hch 14,23 · 2 Tim 2,2', q:'Lo que oíste de mí… confíalo a hombres fieles, capaces de enseñarlo a otros.', p:'El Nuevo Testamento ya muestra a los apóstoles imponiendo las manos y confiando el ministerio a colaboradores.'},
+     ig:{ref:'Catecismo, nn. 77 y 861', p:'Para que el Evangelio se conservara íntegro y vivo, los apóstoles dejaron como sucesores suyos a los obispos, entregándoles su propio cargo de magisterio.'},
+     pregunta:'¿Por qué es importante que nuestra fe de hoy esté conectada con lo que los apóstoles enseñaron y celebraron desde el principio?'},
+
+    {id:'ignacio_catolica', lane:'iglesia', date:'c. 107–110 d.C.', y:108, title:'Primer registro del nombre «Iglesia católica»',
+     cert:'firme', certNote:'Las siete cartas auténticas de San Ignacio de Antioquía son uno de los testimonios mejor establecidos de la literatura cristiana primitiva.',
+     med:{on:['antioquia','esmirna','roma'], sides:{esmirna:'r'}, caption:'Camino de Antioquía a Roma, Ignacio escribe a Esmirna y a los romanos'},
+     que:'Camino a su martirio en Roma, Ignacio de Antioquía emplea por primera vez por escrito la expresión <i>Katholiké Ekklesía</i> («Iglesia católica») vinculada al obispo, los presbíteros y los diáconos, y saluda a la Iglesia de Roma como la que «preside en la caridad».',
+     cita:'Ignacio de Antioquía (Carta a los Esmirniotas 8, 2; Carta a los Romanos) · Martirio de Policarpo (c. 155)', citaFuente:true,
+     contexto:'Ignacio, obispo de Antioquía (Siria), fue arrestado bajo Trajano y conducido bajo custodia militar hacia Roma para ser arrojado a las fieras. En el trayecto escribió siete cartas a distintas comunidades. En Esmirna acuña la frase célebre: «Donde está Jesucristo, allí está la Iglesia católica», es decir, la Iglesia universal y entera, unida en torno a su obispo y a la Eucaristía. Décadas después, el Martirio de Policarpo confirma el uso habitual del mismo nombre.',
+     importa:'Prueba que el nombre «Iglesia católica» y los tres grados del ministerio ordenado (obispo, presbíteros y diáconos) ya eran realidad común apenas diez años después de la muerte del último apóstol.',
+     at:{ref:'Hch 11,26', q:'En Antioquía fue donde por primera vez los discípulos recibieron el nombre de cristianos.', p:'La misma ciudad donde nació el nombre de «cristianos» dio al obispo que dejó por escrito el nombre de «Iglesia católica».'},
+     ig:{ref:'Catecismo, n. 830', p:'La palabra «católica» significa «universal» en el sentido de «según la totalidad» o «según la integridad». La Iglesia es católica porque Cristo está presente en ella y porque ha sido enviada a todo el género humano.'},
+     pregunta:'Ignacio dice que Roma «preside en la caridad». ¿Cómo debería notarse la autoridad en la Iglesia según el Evangelio?'},
+
+    {id:'justino_gayo', lane:'iglesia', date:'c. 155–160 d.C.', y:158, title:'La Misa primitiva y el Trofeo de Gayo',
+     cert:'firme', certNote:'Texto conservado de San Justino Mártir y cita de Gayo preservada por Eusebio; la arqueología vaticana confirmó el edículo del siglo II.',
+     med:{on:['roma'], caption:'Justino enseña en Roma y hacia el 160 se levanta el monumento sobre la tumba de Pedro'},
+     que:'Justino Mártir describe ante el emperador la celebración dominical romana: lecturas de los apóstoles y profetas, homilía, oración común, paz fraterna y pan y vino consagrados en la Eucaristía, con una estructura idéntica a la Misa actual. Hacia el año 160 se levanta un pequeño monumento funerario (el «Trofeo») junto al Muro Rojo en la colina del Vaticano.',
+     cita:'Justino Mártir (Primera Apología 65–67) · Presbítero Gayo (c. 199–200, en Eusebio HE II, 25)', citaFuente:true,
+     contexto:'Justino, filósofo convertido que abrió escuela en Roma y murió mártir hacia el 165, quiso desmontar las calumnias contra los cristianos explicando abiertamente qué hacían cada domingo. Años después, hacia el 199–200, el presbítero romano Gayo responde a un adversario diciendo: «Yo puedo mostrar los trofeos [monumentos funerarios] de los apóstoles: si vas al Vaticano o a la vía Ostiense, encontrarás los trofeos de quienes fundaron esta Iglesia».',
+     importa:'Si un cristiano del siglo II entrara hoy a nuestra Misa del domingo, reconocería cada parte. Además, el testimonio de Gayo señala un lugar físico concreto en el Vaticano antes de que existiera ninguna basílica.',
+     at:{ref:'1 Cor 11,23-26', q:'Hagan esto en memoria mía.', p:'Lo que Pablo transmitió en Corinto se celebra en Roma con la misma fidelidad un siglo más tarde.'},
+     ig:{ref:'Catecismo, n. 1345', p:'El Catecismo cita íntegramente el relato de San Justino como testimonio fiel de la estructura fundamental de la celebración eucarística que la Iglesia conserva hasta hoy.'},
+     pregunta:'Al saber que la estructura de nuestra Misa es la misma desde el siglo II, ¿qué cambia en nuestra forma de vivir el domingo?'},
+
+    {id:'ireneo_epigrafia', lane:'iglesia', date:'c. 180–258 d.C.', y:215, title:'Catálogos de sucesión y memoria en Roma',
+     cert:'firme', certNote:'Obras patrísticas conservadas y epigrafía cristiana verificada en excavaciones romanas.',
+     med:{on:['roma','esmirna'], caption:'Ireneo (discípulo de Policarpo de Esmirna) señala a Roma como referencia de la fe apostólica'},
+     que:'Ireneo de Lyon enumera los primeros doce obispos de Roma desde Pedro y Pablo hasta Eleuterio y señala la «más excelente autoridad» de Roma para custodiar la fe. En las Catacumbas de San Sebastián (Vía Apia) cientos de grafitis invocan a Pedro y Pablo. En el Muro G vaticano aparece la inscripción griega <i>Petros eni</i> («Pedro está aquí»).',
+     cita:'Ireneo (Contra las herejías III, 3, 2–3) · Tertuliano (De praescriptione 32, 36) · Cipriano (Epístola 59) · Epigrafía de San Sebastián y Muro G', citaFuente:true,
+     contexto:'Frente a grupos gnósticos que afirmaban tener enseñanzas secretas, los [[padres_iglesia|Padres de la Iglesia]] (Ireneo en Galia, Tertuliano y Cipriano en el norte de África) proponen una prueba pública: revisar la lista continua de obispos desde los apóstoles. Mientras tanto, durante las persecuciones del siglo III, los cristianos de Roma dejan grabados cientos de ruegos a Pedro y Pablo en la Vía Apia y protegen el sepulcro vaticano con el llamado Muro G.',
+     importa:'La unidad doctrinal de la Iglesia no dependía de opiniones privadas, sino de una memoria pública, verificable y compartida entre Iglesias de Oriente, África y Occidente.',
+     at:{ref:'1 Tim 6,20', q:'Guarda el depósito que se te ha confiado.', p:'Ireneo llama precisamente «depósito» de la fe a la enseñanza apostólica custodiada en las Iglesias.'},
+     ig:{ref:'Catecismo, nn. 815 y 857', p:'La Iglesia es apostólica porque está edificada sobre los apóstoles, guarda su enseñanza y sigue siendo instruida, santificada y dirigida por ellos gracias a sus sucesores.'},
+     pregunta:'Cuando hoy hay tantas opiniones distintas sobre Dios, ¿cómo nos ayuda contar con una memoria común desde los apóstoles?'},
+
+    {id:'nicea_constantino', lane:'iglesia', date:'313–325 d.C.', y:320, title:'Legalización, Basílica de Constantino y Concilio de Nicea',
+     cert:'firme', certNote:'Hechos históricos y arqueológicos ampliamente documentados; el Concilio de Nicea es el primer concilio ecuménico.',
+     med:{on:['roma','antioquia','alejandria'], caption:'La paz de la Iglesia permite construir sobre la tumba de Pedro y reunir a los obispos en Nicea'},
+     que:'El Edicto de Milán (313) legaliza una Iglesia que ya llevaba casi tres siglos extendiéndose. Constantino nivela una necrópolis pagana en la ladera vaticana para levantar la primera basílica, alineando su altar mayor exactamente sobre el edículo del siglo II. En Nicea (325) se define la plena divinidad de Cristo y nace el Credo.',
+     cita:'Edicto de Milán · Eusebio de Cesarea (Historia Eclesiástica, c. 324) · Actas de Nicea I (canon 6)', citaFuente:true,
+     contexto:'Constantino no «fundó» la Iglesia católica: puso fin a las persecuciones y devolvió los bienes confiscados. Construir sobre la ladera inclinada del Vaticano fue una obra dificilísima porque exigió rellenar una necrópolis en uso; solo se hizo porque los cristianos sabían que allí estaba el trofeo de Pedro. Poco después, en Nicea (cerca de Constantinopla), unos 300 obispos venidos de todo el mundo confesaron que Jesús es «Dios verdadero de Dios verdadero, consustancial al Padre».',
+     importa:'Cada domingo rezamos el Credo que nació en Nicea. Y la basílica de San Pedro existe en ese sitio exacto —lejos del centro antiguo de Roma— únicamente por la tumba del pescador de Galilea.',
+     at:{ref:'Jn 1,1 · Jn 20,28', q:'La Palabra era Dios… ¡Señor mío y Dios mío!', p:'Nicea no inventó la divinidad de Cristo: defendió con precisión lo que el Evangelio ya confesaba desde el principio.'},
+     ig:{ref:'Catecismo, nn. 195 y 465', p:'El Símbolo de Nicea-Constantinopla conserva la fe apostólica frente a quienes negaban que el Hijo fuera verdadero Dios.'},
+     pregunta:'¿Qué frase del Credo que rezamos los domingos nos toca más profundamente hoy?'},
+
+    {id:'canon_calcedonia', lane:'iglesia', date:'354–451 d.C.', y:400, title:'Canon de la Biblia y Concilio de Calcedonia',
+     cert:'firme', certNote:'Listas canónicas y actas conciliares conservadas íntegramente.',
+     med:{on:['roma','efeso','alejandria','antioquia'], caption:'Los concilios de Roma, África, Éfeso y Calcedonia confirman la Biblia y la fe en Cristo'},
+     que:'El Catálogo Liberiano (354) documenta los pontificados romanos con fechas consulares. El Sínodo de Roma (382) y los concilios de Hipona (393) y Cartago (397) confirman el [[canon_biblico|canon]] de los 73 libros bíblicos. En Calcedonia (451), tras leer la carta del papa León I sobre las dos naturalezas de Cristo, los obispos aclaman: «Pedro ha hablado por boca de León».',
+     cita:'Cronógrafo del 354 · Sínodo de Roma (Dámaso I) · Concilios de Hipona, Cartago, Éfeso (431) y Calcedonia (451)', citaFuente:true,
+     contexto:'Durante los primeros siglos circularon muchos escritos cristianos, incluidos libros [[apocrifos|apócrifos]]. Fue la Iglesia, guiada por el Espíritu Santo y reunida en sínodos, la que discernió qué libros eran inspirados —46 del Antiguo Testamento y 27 del Nuevo— y los reunió en un solo volumen. En Éfeso (431) se reconoció a María como Madre de Dios (<i>Theotókos</i>), y en Calcedonia (451) se confesó que Cristo es verdadero Dios y verdadero hombre.',
+     importa:'La Biblia que hoy tenemos en las manos nació dentro de la vida de la Iglesia: fue la Iglesia apostólica quien escribió el Nuevo Testamento y quien discernió la lista completa de las Escrituras.',
+     at:{ref:'2 Pe 1,20-21', q:'Ninguna profecía de la Escritura es asunto de interpretación personal.', p:'La Escritura nació en el pueblo de Dios y se lee en comunión con la Iglesia que la recibió.'},
+     ig:{ref:'Catecismo, nn. 120 y 467', p:'La Tradición apostólica hizo discernir a la Iglesia qué escritos debían formar parte de la lista de los Libros Sagrados (n. 120). En Calcedonia confesamos a un solo y mismo Cristo en dos naturalezas, sin confusión ni división (n. 467).'},
+     pregunta:'¿Sabíamos cómo se formó la lista de los libros de la Biblia? ¿Qué confianza nos da saber que la Iglesia los discernió en oración y comunión?'},
+
+    {id:'cisma_reforma', lane:'iglesia', date:'Siglos VI–XVI', y:500, y2:1600, title:'Permanencia, Gran Cisma y Reforma', nomap:true,
+     cert:'firme', certNote:'Documentado en archivos pontificios, crónicas medievales y actas conciliares.',
+     que:'Tras la caída del Imperio romano de Occidente, el <i>Liber Pontificalis</i> (desde el siglo VI) sigue registrando cada pontificado. En 1054 ocurre el Gran Cisma con la Iglesia ortodoxa, que comparte los primeros mil años y la [[sucesion_apostolica|sucesión apostólica]]. En 1517 inicia la Reforma protestante ([[sola_scriptura|Sola Scriptura]]); el Concilio de Trento (1545–1563) reafirma la doctrina, los sacramentos y el canon bíblico.',
+     cita:'Liber Pontificalis · Actas del Concilio de Trento', citaFuente:true,
+     contexto:'En estos mil años cayeron imperios y cambiaron fronteras, pero la sucesión de los obispos en comunión con Roma continuó sin interrupción. La separación de 1054 dejó una herida dolorosa entre Oriente y Occidente, aunque ambos conservaron los siete sacramentos y el sacerdocio apostólico. En el siglo XVI, frente a la ruptura de la Reforma, el Concilio de Trento impulsó una profunda renovación pastoral, la formación del clero y la confirmación definitiva del [[canon_biblico|canon]] de 73 libros.',
+     importa:'Ayuda a entender por qué existen hoy distintas confesiones cristianas y qué compartimos con ellas, sin perder de vista la continuidad histórica de la Iglesia católica desde el siglo I.',
+     at:{ref:'Jn 17,21', q:'Que todos sean uno, como tú, Padre, en mí y yo en ti.', p:'La oración de Jesús por la unidad sigue interpelando a todos los cristianos cada vez que miramos las divisiones de la historia.'},
+     ig:{ref:'Catecismo, nn. 817–820', p:'Las rupturas que hieren la unidad del Cuerpo de Cristo no se dieron sin culpa de hombres de una y otra parte. Hoy el Espíritu impulsa el camino hacia la unidad que Cristo quiere.'},
+     pregunta:'Al conocer la historia de las divisiones entre cristianos, ¿cómo podemos vivir con caridad y respeto sin diluir nuestra propia fe?'},
+
+    {id:'arqueologia_hoy', lane:'iglesia', date:'1939–2025', y:1982, title:'Confirmación arqueológica y sucesión hasta hoy',
+     cert:'firme', certNote:'Informes arqueológicos publicados de las excavaciones vaticanas (1939–1949 y 1953–1968) y registro oficial del Anuario Pontificio.',
+     med:{on:['roma'], caption:'Bajo el altar mayor de San Pedro se hallaron el Muro Rojo, el Muro G y los restos del siglo I'},
+     que:'Las excavaciones de la Necrópolis Vaticana (1939–1949) descubren bajo el altar mayor el Muro Rojo, el edículo del siglo II, el Muro G con la inscripción <i>Petros eni</i> y los restos óseos de un varón del siglo I anunciados por Pablo VI en 1968. Los Concilios Vaticano I (1869–1870) y Vaticano II (1962–1965) consolidan la etapa moderna hasta el papa León XIV (elegido en mayo de 2025, 267.º sucesor de Pedro).',
+     cita:'Excavaciones vaticanas (Margherita Guarducci, Venerando Correnti) · Anuario Pontificio', citaFuente:true,
+     contexto:'Durante siglos algunos dudaron de que la tumba de Pedro estuviera realmente bajo la basílica de San Pedro. Al excavar bajo las grutas vaticanas a partir de 1939, los arqueólogos hallaron la secuencia intacta desde la basílica de Constantino hasta el trofeo del año 160 y una sepultura humilde del siglo I. A su vez, el Concilio Vaticano II renovó la liturgia, puso la Escritura en manos de todos los fieles y recordó que la Iglesia es pueblo de Dios en camino.',
+     importa:'Cierra el arco de casi dos mil años: la misma Iglesia que comenzó en Jerusalén y recibió el testimonio de Pedro y Pablo en Roma sigue viva, celebrando la misma Eucaristía y anunciando al mismo Cristo hoy.',
+     at:{ref:'Mt 28,20', q:'Yo estoy con ustedes todos los días, hasta el fin del mundo.', p:'La permanencia de la Iglesia a través de veinte siglos es signo de la fidelidad de Cristo a su promesa.'},
+     ig:{ref:'Catecismo, n. 865', p:'La Iglesia es una, santa, católica y apostólica en su identidad profunda y última, porque en ella existe ya y se consumará al fin el Reino de los cielos.'},
+     pregunta:'Mirando esta historia desde los apóstoles hasta hoy, ¿qué nos anima más para vivir y transmitir nuestra fe en este tiempo?'}
+   ]
+  }
 ];
 
 // ---------- state ----------
@@ -1818,7 +1953,14 @@ function renderEvent(){
         <section class="ask"><span class="mk" aria-hidden="true">?</span><h4>PARA COMPARTIR EN GRUPO</h4><p>${ev.pregunta}</p></section>
       </div>
     </article>
+    ${c.ecumNote ? ecumHTML(c.ecumNote) : ''}
     ${navHTML()}`;
+}
+function ecumHTML(note){
+  return `<details class="ecum">
+    <summary>${note.title}</summary>
+    <div class="ecum-body">${note.items.map(it=>`<div class="ecum-col"><h5>${it.label}</h5><p>${terms(it.text)}</p></div>`).join('')}</div>
+  </details>`;
 }
 function tradHTML(list){
   return [].concat(list).map(t=>{
