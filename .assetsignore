@@ -15,3 +15,5 @@ wrangler.jsonc
 .assetsignore
 CNAME
 .nojekyll
+
+/compartiendo/
