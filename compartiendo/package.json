@@ -1,0 +1,19 @@
+{
+  "name": "compartiendo-el-pan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "verify": "wrangler deploy --dry-run --outdir=dist",
+    "deploy": "wrangler deploy",
+    "demo": "node demo/build.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.54.0"
+  },
+  "engines": { "node": ">=22" }
+}
