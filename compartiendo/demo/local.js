@@ -18,6 +18,7 @@ function demoRequest(path, body) {
     confirmados: state.contributions.filter(row => row.confirmed).reduce((total, row) => total + row.monto, 0),
     gastos: state.expenses.reduce((total, row) => total + row.monto, 0),
     desglose: state.expenses,
+    historial: state.contributions.filter(row => row.confirmed).slice(0, 100),
     pendientes: state.contributions.filter(row => !row.confirmed),
     comprobantes: state.expenses.map(row => ({ ...row, tieneTicket: Boolean(row.ticket) })),
   };

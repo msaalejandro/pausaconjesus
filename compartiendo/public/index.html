@@ -3,108 +3,202 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f3ede2">
+  <meta name="theme-color" content="#fcf8ef">
+  <meta name="description" content="Conoce la meta de Compartiendo el pan, cuánto hemos reunido y a cuántas personas podemos apoyar con tu aporte.">
   <title>Compartiendo el pan · Pausa con Jesús</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.js"></script>
 </head>
 <body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="brand" viewBox="0 0 48 48">
+        <g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+          <path d="M3 40c14-9 28-9 42 0M9 44q15-9 30 0M24 33V9M16 17h16" stroke-width="2.7"/>
+          <path d="M24 1v3m-13 2 3 4M3 17l5 1M3 30l6-2M37 6l-3 4m11 7-5 1m5 12-6-2"/>
+        </g>
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+      <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></symbol>
+      <symbol id="wheat" viewBox="0 0 86 53">
+        <path d="M3 47Q57 19 78 5M11 43Q48 29 82 32" fill="none" stroke="currentColor" stroke-width="1.9"/>
+        <path fill="currentColor" d="M28 34q-5-11 7-22 1 13-7 22m9-5q-2-11 10-21-1 15-10 21m12-7Q49 9 60 4q-3 14-11 18m14-9Q68 2 84 2q-7 10-21 11M38 31q15 7 23-5-16-1-23 5m14-8q16 5 24-5-14-2-24 5M28 38q11 13 20 8-10-8-20-8m16-4q8 10 19 9-8-10-19-9m15-2q10 9 23 4-9-6-23-4"/>
+      </symbol>
+      <g id="roll" stroke="#854820" stroke-linejoin="round" stroke-width="1.1">
+        <path fill="#cb7333" d="M0 16C0 9 8 2 17 1 28-1 42 6 41 15 40 21 30 24 18 24 7 24 0 21 0 16Z"/>
+        <path fill="#e9a44f" stroke="none" d="M1 15Q5 4 17 2 30 1 38 10C31 20 10 24 1 15Z"/>
+        <path fill="#ffe1a3" stroke="#b96b27" stroke-width=".65" d="M8 6q7 0 9 10L12 12ZM16 2q8 2 10 12l-6-5ZM24 2q9 2 10 10l-6-5Z"/>
+        <path fill="none" stroke-width=".75" d="m4 14 2-2m-1 5 3-3m21 7 3-3m1 2 4-5m-27 2 1-1m10 1 1-1"/>
+      </g>
+      <symbol id="bread1" viewBox="0 0 82 49"><use href="#roll" transform="translate(15 17) rotate(-7 20 12) scale(1.2)"/></symbol>
+      <symbol id="bread2" viewBox="0 0 82 49"><use href="#roll" transform="translate(10 10) rotate(-20 20 12)"/><use href="#roll" transform="translate(29 19) rotate(7 20 12)"/></symbol>
+      <symbol id="bread3" viewBox="0 0 82 49">
+        <use href="#roll" transform="translate(18 4) rotate(-9 20 12)"/>
+        <use href="#roll" transform="translate(4 19) rotate(-9 20 12)"/>
+        <use href="#roll" transform="translate(38 19) rotate(8 20 12)"/>
+      </symbol>
+    </defs>
+  </svg>
+  <a class="skip" href="#calcular">Ir a los aportes</a>
   <header class="mast wrap">
-    <a class="marca" href="https://pausaconjesus.com">Pausa con Jesús</a>
-    <button id="open-admin" class="quiet" aria-expanded="false" aria-controls="admin">Organizador</button>
+    <a class="marca" href="https://pausaconjesus.com"><svg aria-hidden="true"><use href="#brand"/></svg>Pausa con Jesús</a>
+    <nav aria-label="Acciones de la colecta">
+      <button id="share" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10.5 6-4m-6 7 6 4"/></svg>Compartir</button>
+      <button id="open-admin" aria-haspopup="dialog" aria-label="Organizador"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 14v3"/></svg><span>Organizador</span></button>
+    </nav>
   </header>
-  <main class="wrap">
+  <main>
+    <p id="demo-note" class="note" hidden>Demostración con datos ficticios. Se guarda en este navegador, sin autenticación ni sincronización.</p>
     <section class="hero" aria-labelledby="title">
-      <div class="hero-text">
-        <h1 id="title">Compartiendo<br>el pan</h1>
-        <p id="activity-name">Desayuno comunitario</p>
-        <a class="button" href="#calcular">Calcula tu aporte</a>
+      <img src="./desayuno.webp" alt="" width="2172" height="724" fetchpriority="high">
+      <div class="wrap">
+        <div class="intro">
+          <p class="eyebrow" id="activity-name"></p>
+          <h1 id="title">Compartiendo<br> <em>el pan</em> <svg aria-hidden="true"><use href="#wheat"/></svg></h1>
+          <p id="purpose">Una colecta de Pausa con Jesús.</p>
+          <a class="jump" href="#calcular">Quiero apoyar <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
       </div>
-      <img src="./comunidad.webp" alt="" width="960" height="536" fetchpriority="high">
     </section>
-    <p id="notice" class="alert" role="alert" hidden></p>
-    <p id="demo-note" class="note" hidden>Datos ficticios para explorar la demo. Los cambios se guardan en este navegador.</p>
-    <div class="columns">
-      <section class="paper progress" aria-labelledby="avance">
-        <h2 id="avance">Lo que reunimos</h2>
-        <p class="amount"><span id="confirmed">—</span> <small>MXN</small></p>
-        <p id="impact" class="impact"></p>
-        <p id="next" class="muted"></p>
-        <ol id="milestones" class="milestones" aria-label="Progreso por meta"></ol>
-      </section>
-      <section id="calcular" class="paper calculator" aria-labelledby="aporte">
-        <h2 id="aporte">¿Cuánto puedes ayudar?</h2>
-        <p id="unit" class="muted"></p>
-        <div class="preset" id="presets" aria-label="Importes sugeridos"></div>
-        <label for="amount">Tu aporte en pesos</label>
-        <input type="number" inputmode="decimal" id="amount" step=".01" placeholder="0.00">
-        <p class="estimate" id="estimate" aria-live="polite">Elige un importe para ver el impacto estimado.</p>
-        <p class="fine">La estimación suma los aportes confirmados. Esta calculadora no cobra ni registra un pago.</p>
-      </section>
+    <div class="wrap">
+      <noscript>Activa JavaScript para consultar las metas y los aportes.</noscript>
+      <div id="notice" role="alert" hidden><span id="problem"></span> <button class="text" id="retry">Volver a intentar</button></div>
+      <p id="loading" role="status">Consultando el avance de la colecta…</p>
+      <div id="content" hidden>
+        <div class="columns">
+          <section class="progress" aria-labelledby="avance">
+            <h2 id="avance">Avance de la colecta</h2>
+            <div class="total"><p><strong id="confirmed"></strong> <span id="target"></span></p><b id="percent"></b></div>
+            <progress id="meter" aria-label="Avance hacia la meta actual"></progress>
+            <p id="next"></p>
+            <ol id="milestones" aria-label="Metas acumuladas"></ol>
+            <p id="impact" class="fine"></p>
+          </section>
+          <section id="calcular" class="calculator" aria-labelledby="aporte" tabindex="-1">
+            <h2 id="aporte">Tu aporte</h2>
+            <p id="unit"></p>
+            <div class="preset" id="presets" role="group" aria-label="Elige tu aporte en pesos"></div>
+            <div id="custom" hidden>
+              <label for="amount">Otro monto en pesos</label>
+              <input type="text" inputmode="decimal" id="amount" autocomplete="off" maxlength="12" placeholder="0.00" aria-describedby="estimate">
+            </div>
+            <p id="estimate" aria-live="polite" aria-atomic="true"></p>
+            <button class="primary" id="help" aria-haspopup="dialog"><span id="help-label">Quiero aportar</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <p class="fine" id="method">La entrega se acuerda con el equipo. Aquí no se hacen cobros.</p>
+          </section>
+        </div>
+        <section class="ledger" aria-labelledby="accounts">
+          <h2 id="accounts">Cuentas de la colecta</h2>
+          <dl id="balance"></dl>
+          <details id="breakdown">
+            <summary id="expense-title">Ver gastos</summary>
+            <ul class="entries" id="expenses"></ul>
+          </details>
+          <p id="empty" class="fine">Aquí aparecerá el detalle del primer gasto cuando el equipo lo registre.</p>
+        </section>
+      </div>
     </div>
-    <details class="paper ledger">
-      <summary>Gastos y saldo de cierre</summary>
-      <dl id="balance" class="balance"></dl>
-      <ul id="expenses" class="entries"></ul>
-    </details>
-    <section id="admin" class="paper admin" hidden aria-labelledby="admin-title">
-      <div class="section-head">
-        <h2 id="admin-title">Organizador</h2>
-        <button type="button" id="close-admin" class="quiet">Cerrar panel</button>
-      </div>
-      <form id="sign-in">
-        <label for="token">Clave de organizador</label>
-        <input id="token" type="password" required autocomplete="off" spellcheck="false">
-        <button class="button">Abrir panel</button>
-      </form>
-      <div id="admin-tools" hidden>
-        <p class="fine">Usa alias y conceptos sin datos de contacto. Los tickets quedan en el panel.</p>
-        <form id="settings" class="form-block">
-          <h3>Configurar el impacto</h3>
-          <div class="fields">
-            <label>Actividad<input name="nombre" required maxlength="80"></label>
-            <label>Tipo de ayuda<input name="ayuda" required maxlength="60" placeholder="Desayuno completo"></label>
-            <label>Costo por persona en MXN<input name="costo" required type="number" min=".01" step=".01"></label>
-            <label>Aporte mínimo en MXN<input name="minimo" required type="number" min=".01" step=".01"></label>
-          </div>
-          <label>Metas en MXN, una por línea<textarea name="metas" required rows="3" aria-describedby="goals-hint"></textarea></label>
-          <p id="goals-hint" class="fine">De una a seis metas, ordenadas de menor a mayor. Escribe 3000 para representar $3,000.</p>
-          <button class="button">Guardar configuración</button>
-        </form>
-        <div class="fields">
-          <form id="contribution" class="form-block">
-            <h3>Registrar aporte pendiente</h3>
-            <label>Alias opcional<input name="alias" maxlength="60"></label>
-            <label>Importe en MXN<input name="monto" type="number" min=".01" step=".01" required></label>
-            <button class="button">Guardar pendiente</button>
-          </form>
-          <form id="expense" class="form-block">
-            <h3>Registrar gasto</h3>
-            <label>Concepto público<input name="concepto" required maxlength="80"></label>
-            <label>Importe en MXN<input name="monto" type="number" min=".01" step=".01" required></label>
-            <label>Ticket privado (JPG o PNG)<input id="file" type="file" accept="image/jpeg,image/png"></label>
-            <img id="ticket-preview" class="receipt" alt="Vista previa del ticket" hidden>
-            <button id="save-expense" class="button">Guardar gasto</button>
-          </form>
-        </div>
-        <div class="section-head">
-          <h3>Aportes por confirmar</h3>
-          <button type="button" class="quiet" id="refresh">Actualizar lista</button>
-        </div>
-        <ul id="queue" class="entries"></ul>
-        <h3>Comprobantes</h3>
-        <ul id="receipts" class="entries"></ul>
-        <button type="button" class="quiet" id="reset" hidden>Restaurar datos de ejemplo</button>
-      </div>
-      <p role="status" id="admin-status"></p>
-    </section>
   </main>
-  <footer class="wrap">Compartiendo el pan · Una actividad de Pausa con Jesús</footer>
-  <dialog id="receipt-dialog">
-    <h2 id="receipt-title">Comprobante</h2>
+  <footer class="wrap">
+    <a class="marca" href="https://pausaconjesus.com"><svg aria-hidden="true"><use href="#brand"/></svg>Pausa con Jesús</a>
+    <a href="#title">Volver arriba ↑</a>
+  </footer>
+  <dialog id="message" aria-labelledby="message-title">
+    <div class="section-head">
+      <h2 id="message-title"></h2>
+      <button class="close" aria-label="Cerrar" data-close><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <p id="instructions"></p>
+    <textarea id="draft" readonly aria-label="Texto para copiar" rows="3"></textarea>
+    <button class="primary" id="copy-button"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span id="copy-label"></span></button>
+    <p role="status" id="copy-status"></p>
+  </dialog>
+  <dialog id="admin" aria-labelledby="admin-title">
+    <div class="section-head">
+      <h2 id="admin-title">Organizador</h2>
+      <button id="close-admin" class="close" aria-label="Cerrar panel y salir" data-close><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <form id="sign-in">
+      <p>Acceso privado para registrar aportes, confirmar entregas y llevar las cuentas.</p>
+      <label for="token">Clave de organizador</label>
+      <input id="token" type="password" required autocomplete="off" spellcheck="false">
+      <button class="primary">Abrir panel</button>
+    </form>
+    <div id="admin-tools" hidden>
+      <div id="panels" role="group" aria-label="Secciones del panel">
+        <button data-panel="aportes" aria-pressed="true">Aportes</button>
+        <button data-panel="gastos" aria-pressed="false">Gastos</button>
+        <button data-panel="settings" aria-pressed="false">Actividad</button>
+      </div>
+      <div id="aportes">
+        <h3>Nuevo aporte</h3>
+        <p id="minimum" class="fine"></p>
+        <form id="contribution">
+          <div class="fields">
+            <label>Monto en MXN<input name="monto" type="number" step=".01" required></label>
+            <label>Alias opcional<input name="alias" maxlength="60" placeholder="Anónimo" autocomplete="off"></label>
+          </div>
+          <button class="primary">Guardar como pendiente</button>
+        </form>
+        <div class="section-head"><h3>Pendientes</h3><button class="text" id="refresh">Actualizar lista</button></div>
+        <ul id="queue" class="entries"></ul>
+        <details><summary id="history-label">Aportes confirmados</summary><ul id="history" class="entries"></ul></details>
+      </div>
+      <div id="gastos" hidden>
+        <h3>Nuevo gasto</h3>
+        <p class="fine">El concepto y el monto serán públicos. Omite los datos personales. Solo el equipo puede ver el ticket.</p>
+        <form id="expense">
+          <div class="fields">
+            <label>Concepto<input name="concepto" required maxlength="80"></label>
+            <label>Monto en MXN<input name="monto" type="number" min=".01" step=".01" required></label>
+          </div>
+          <label>Ticket opcional · JPG o PNG de hasta 10 MB<input id="file" type="file" accept="image/jpeg,image/png"></label>
+          <div id="preview-box" hidden>
+            <img id="ticket-preview" class="receipt" alt="Vista previa del ticket">
+            <button type="button" id="remove-image" class="text">Quitar ticket</button>
+          </div>
+          <button id="save-expense" class="primary">Revisar gasto</button>
+        </form>
+        <h3>Gastos registrados</h3>
+        <ul id="receipts" class="entries"></ul>
+      </div>
+      <form id="settings" hidden>
+        <h3>Configurar la actividad</h3>
+        <p class="fine">Los cambios se verán en la página pública y se aplicarán también a lo ya reunido.</p>
+        <div class="fields">
+          <label>Nombre de la actividad<input name="nombre" required maxlength="80"></label>
+          <label>Tipo de ayuda<input name="ayuda" required maxlength="60" placeholder="Desayuno completo"></label>
+          <label>Costo por persona en MXN<input name="costo" required type="number" min=".01" step=".01"></label>
+          <label>Aporte mínimo en MXN<input name="minimo" required type="number" min=".01" step=".01"></label>
+        </div>
+        <label>Metas en MXN, una por línea<textarea name="metas" required rows="3" aria-describedby="goals-hint"></textarea></label>
+        <p id="goals-hint" class="fine">De una a seis metas acumuladas, de menor a mayor. Escribe 3000 para indicar $3,000.</p>
+        <p id="preview-goals" aria-live="polite"></p>
+        <label>Cómo coordinar la entrega (opcional)<textarea name="instrucciones" maxlength="300" rows="2" placeholder="Por ejemplo, acércate al equipo al terminar la reunión."></textarea></label>
+        <p class="fine">Este mensaje se mostrará a quien quiera aportar. Evita publicar información privada.</p>
+        <button class="primary">Revisar cambios</button>
+      </form>
+      <button type="button" class="text" id="reset" hidden>Restaurar datos de ejemplo</button>
+      <button id="exit" class="text" data-close>Cerrar panel y salir</button>
+    </div>
+    <p role="status" id="admin-status"></p>
+  </dialog>
+  <dialog id="review" aria-labelledby="review-title">
+    <h2 id="review-title"></h2>
+    <p id="review-detail"></p>
+    <div class="section-head">
+      <button id="cancel" class="text" data-close autofocus>Cancelar</button>
+      <button id="approve" class="primary"></button>
+    </div>
+  </dialog>
+  <dialog id="receipt-dialog" aria-labelledby="receipt-title">
+    <div class="section-head">
+      <h2 id="receipt-title">Comprobante</h2>
+      <button class="close" aria-label="Cerrar comprobante" data-close><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
     <img class="receipt" id="receipt-image" alt="Imagen del comprobante">
-    <form method="dialog"><button class="button">Cerrar</button></form>
   </dialog>
 </body>
 </html>

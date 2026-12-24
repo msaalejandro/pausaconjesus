@@ -10,13 +10,26 @@ privados. La calculadora pública no procesa pagos.
 El panel permite cambiar el nombre de la actividad, el tipo de ayuda, su costo
 por persona, el mínimo y de una a seis metas ascendentes en MXN. Los importes se
 almacenan en centavos. Personas con ayuda completa estimada es la parte entera
-de dividir monto entre costo por persona. El impacto de un aporte parcial se
-muestra como porcentaje. Los fondos confirmados se suman antes de estimar
+de dividir monto entre costo por persona. La calculadora muestra las plazas completas y el monto aportado para la siguiente persona. Los fondos confirmados se suman antes de estimar
 personas, así que los aportes pequeños se acumulan.
 
 Configuración inicial: desayuno completo, $75 por persona y aportes desde $50.
 Los escalones de $3,000, $4,500 y $6,000 representan 40, 60 y 80 personas.
 El servicio en línea empieza con $0 y no contiene los datos ficticios de la demo.
+
+El panel permite escribir indicaciones públicas para acordar la entrega. Sin
+esas indicaciones se prepara un mensaje para quien compartió la colecta.
+Copiarlo no envía datos ni cambia el avance. El historial privado presenta
+hasta 100 aportes confirmados, ordenados por registro, y los listados de gastos
+muestran los 100 registros más recientes. Los totales incluyen todos los registros.
+
+## Recursos visuales
+
+La escena de la canasta se creó con ImageGen para esta actividad a partir del
+diorama de Pausa con Jesús. Se aplican las condiciones de recursos visuales del
+proyecto. Los archivos latinos de [Cormorant Garamond](https://fontsource.org/fonts/cormorant-garamond)
+y [Atkinson Hyperlegible](https://fontsource.org/fonts/atkinson-hyperlegible)
+proceden de Fontsource. Sus licencias OFL se incluyen en `public/tipos`.
 
 ## Cloudflare
 
