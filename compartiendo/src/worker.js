@@ -10,6 +10,7 @@ const reference = z.string().regex(/^[a-zA-Z0-9_-]{8,72}$/);
 const contribution = z.object({ referencia: reference, alias: label(60).optional(), monto: amount }).strict();
 const configuration = z.object({
   nombre: label(80), ayuda: label(60), costo: amount, minimo: amount,
+  instrucciones: z.string().trim().max(300).optional(),
   metas: z.array(amount).min(1).max(6).refine(values => values.every((v, i) => i === 0 || v > values[i - 1])),
 }).strict();
 const expense = z.object({
@@ -50,6 +51,7 @@ export class Ledger extends DurableObject {
   }
   admin() {
     return { ...this.summary(),
+      historial: this.db.exec('SELECT alias, amount AS monto FROM contributions WHERE confirmed=1 ORDER BY rowid DESC LIMIT 100').toArray(),
       pendientes: this.db.exec('SELECT id, alias, amount AS monto FROM contributions WHERE confirmed=0 ORDER BY rowid DESC').toArray(),
       comprobantes: this.db.exec('SELECT id, label AS concepto, amount AS monto, ticket IS NOT NULL AS tieneTicket FROM expenses ORDER BY rowid DESC LIMIT 100').toArray() };
   }
